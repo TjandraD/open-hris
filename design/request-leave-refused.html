@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Request leave · PT Sinar Contoh</title>
+    <link rel="stylesheet" href="assets/design.css">
+    <script src="assets/design.js"></script>
+  </head>
+  <body class="app app-staff">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="rail">
+      <div class="rail-company">
+        <strong>PT Sinar Contoh</strong>
+      </div>
+      <div class="rail-menu">
+        <nav aria-label="Main">
+          <a class="rail-link" href="my-leave.html" aria-current="page">My leave</a>
+          <a class="rail-link" href="my-record.html">My record</a>
+        </nav>
+        <div class="rail-user">
+          <strong>Suharti</strong>
+          <span>Packing Operator</span>
+          <a class="rail-text-link" href="sign-in.html">Sign out</a>
+        </div>
+      </div>
+    </header>
+    <main class="main" id="content">
+      <a class="back-link" href="my-leave.html"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4m5-5-5 5 5 5"/></svg> My leave</a>
+      <h1>Request leave</h1>
+      <div class="outcome notice mt-4" id="request-sent" tabindex="-1" hidden>
+        <span class="status status-waiting">Waiting for Budi Santoso</span>
+        <p id="sent-text"></p>
+        <p><a class="link" href="my-leave.html">Back to my leave</a></p>
+      </div>
+      <div class="notice notice-error mt-4" id="request-refused" role="alert">
+        <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v4.75m0 2.75v.01"/></svg>
+        <div>
+          <p><strong>Your request was not sent</strong></p>
+          <p>It asks for 8 days, and you can request up to 6. Your dates and your reason are still here.</p>
+        </div>
+      </div>
+      <form class="form mt-4" id="request-form" action="my-leave.html" data-before novalidate>
+        <div class="field">
+          <label for="leave-type">Leave type</label>
+          <span class="select">
+            <select class="input" id="leave-type" name="leave_type">
+              <option>Annual leave</option>
+            </select>
+            <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7.5 5 5 5-5"/></svg>
+          </span>
+        </div>
+        <div class="field">
+          <div class="form-pair">
+            <div class="field">
+              <label for="start">Start date</label>
+              <input class="input" id="start" type="date" name="start" value="2027-09-20" min="2027-01-01" max="2027-12-31" required>
+            </div>
+            <div class="field">
+              <label for="end">End date</label>
+              <input class="input" id="end" type="date" name="end" value="2027-09-29" min="2027-01-01" max="2027-12-31" aria-describedby="dates-error" aria-invalid="true" required>
+            </div>
+          </div>
+          <p class="field-error" id="dates-error" role="status"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v4.75m0 2.75v.01"/></svg> <span id="dates-error-text">This is 8 days. You can request up to 6 days. Choose an earlier end date.</span></p>
+        </div>
+        <section id="request-count" aria-live="polite">
+          <h2 class="text-xl mb-2">Mon 20 – Wed 29 September: 8 days</h2>
+          <ol class="strip strip-weeks" aria-label="Days in this request">
+            <li class="day day-counted">Mon <b>20</b> Day 1</li>
+            <li class="day day-counted">Tue <b>21</b> Day 2</li>
+            <li class="day day-counted">Wed <b>22</b> Day 3</li>
+            <li class="day day-counted">Thu <b>23</b> Day 4</li>
+            <li class="day day-counted">Fri <b>24</b> Day 5</li>
+            <li class="day">Sat <b>25</b> Off</li>
+            <li class="day">Sun <b>26</b> Off</li>
+            <li class="day day-counted">Mon <b>27</b> Day 6</li>
+            <li class="day day-counted">Tue <b>28</b> Day 7</li>
+            <li class="day day-counted">Wed <b>29</b> Day 8</li>
+          </ol>
+        </section>
+        <div class="field">
+          <label for="reason">Reason</label>
+          <textarea class="input" id="reason" name="reason">Family visit</textarea>
+        </div>
+      </form>
+    </main>
+    <aside class="panel" aria-label="What this request costs">
+      <h2>What this request costs</h2>
+      <div class="my-4" id="request-ledger">
+        <table class="ledger">
+          <caption>Annual leave 2027</caption>
+          <tbody>
+            <tr><th scope="row">Balance</th><td class="number">11</td></tr>
+            <tr><th scope="row">Waiting, 9 – 13 August</th><td class="number">−5</td></tr>
+            <tr><th scope="row">This request</th><td class="number">−8</td></tr>
+          </tbody>
+          <tfoot>
+            <tr class="total"><th scope="row">Days you do not have</th><td class="number">2</td></tr>
+          </tfoot>
+        </table>
+      </div>
+      <div class="panel-section">
+        <h3>Who decides</h3>
+        <ol class="line line-list" aria-label="Reporting line, from the top">
+          <li class="plate plate-decides"><b>Budi Santoso decides</b> <span>Warehouse Supervisor, your manager</span></li>
+          <li class="plate plate-person" aria-current="true"><b>Suharti</b> <span>Packing Operator</span></li>
+        </ol>
+        <p>Your balance changes only when Budi Santoso approves.</p>
+      </div>
+      <div class="panel-foot" data-before>
+        <p class="mb-2 lg:hidden" id="request-effect">8 days is 2 more than you can request.</p>
+        <div class="decision">
+          <button class="button button-primary" id="request-submit" type="submit" form="request-form">Request leave</button>
+        </div>
+      </div>
+    </aside>
+    <script type="application/json" id="page-data">
+{"balance":11,"available":6,"taken":[{"start":"2027-05-10","end":"2027-05-11"},{"start":"2027-08-09","end":"2027-08-13"}]}
+    </script>
+  </body>
+</html>

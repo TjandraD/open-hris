@@ -1,0 +1,174 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Team leave · PT Sinar Contoh</title>
+    <link rel="stylesheet" href="assets/design.css">
+    <script src="assets/design.js"></script>
+  </head>
+  <body class="app app-staff">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="rail">
+      <div class="rail-company">
+        <strong>PT Sinar Contoh</strong>
+      </div>
+      <div class="rail-menu">
+        <nav aria-label="Main">
+          <a class="rail-link" role="link" aria-disabled="true">My leave</a>
+          <a class="rail-link" href="team-leave.html" aria-current="page">Team leave <span class="rail-count"><span data-waiting>2</span> <span class="sr-only">waiting</span></span></a>
+          <a class="rail-link" role="link" aria-disabled="true">My record</a>
+        </nav>
+        <div class="rail-user">
+          <strong>Budi Santoso</strong>
+          <span>Warehouse Supervisor</span>
+          <a class="rail-text-link" href="sign-in.html">Sign out</a>
+        </div>
+      </div>
+    </header>
+    <main class="main" id="content">
+      <div class="page-head">
+        <h1>Team leave</h1>
+      </div>
+      <section class="mt-3" aria-labelledby="to-decide">
+        <h2 class="text-xl mb-2" id="to-decide"><span data-waiting>2</span> to decide</h2>
+        <div class="decide-list">
+          <article class="decide" data-choices data-person="Suharti" aria-labelledby="r-suharti">
+            <div class="decide-head">
+              <div>
+                <h3 id="r-suharti">Suharti</h3>
+                <p class="soft">Packing Operator</p>
+              </div>
+              <div class="text-right">
+                <p><strong>Mon 9 – Fri 13 August</strong></p>
+                <p>5 days, annual leave</p>
+              </div>
+            </div>
+            <p data-overlap>Dedi Kurniawan asks for Thu 12 August too.</p>
+            <div data-before>
+              <p>Balance now 11. <strong>After approval 6.</strong></p>
+              <div class="decision mt-3">
+                <button class="button" type="button" data-choice="reject">Reject<span class="sr-only"> the request of Suharti</span></button>
+                <button class="button button-primary" type="button" data-choice="approve">Approve 5 days<span class="sr-only"> for Suharti</span></button>
+              </div>
+            </div>
+            <div class="outcome" data-result="approve" tabindex="-1" hidden>
+              <span class="status status-approved">You approved this request</span>
+              <p>Suharti has 6 days left.</p>
+            </div>
+            <div class="outcome" data-result="reject" tabindex="-1" hidden>
+              <span class="status status-rejected">You rejected this request</span>
+              <p>Suharti still has 11 days.</p>
+            </div>
+          </article>
+          <article class="decide" data-choices data-person="Dedi Kurniawan" aria-labelledby="r-dedi">
+            <div class="decide-head">
+              <div>
+                <h3 id="r-dedi">Dedi Kurniawan</h3>
+                <p class="soft">Driver</p>
+              </div>
+              <div class="text-right">
+                <p><strong>Thu 12 August</strong></p>
+                <p>1 day, annual leave</p>
+              </div>
+            </div>
+            <p data-overlap>Suharti asks for Thu 12 August too.</p>
+            <div data-before>
+              <p>Balance now 8. <strong>After approval 7.</strong></p>
+              <div class="decision mt-3">
+                <button class="button" type="button" data-choice="reject">Reject<span class="sr-only"> the request of Dedi Kurniawan</span></button>
+                <button class="button button-primary" type="button" data-choice="approve">Approve 1 day<span class="sr-only"> for Dedi Kurniawan</span></button>
+              </div>
+            </div>
+            <div class="outcome" data-result="approve" tabindex="-1" hidden>
+              <span class="status status-approved">You approved this request</span>
+              <p>Dedi Kurniawan has 7 days left.</p>
+            </div>
+            <div class="outcome" data-result="reject" tabindex="-1" hidden>
+              <span class="status status-rejected">You rejected this request</span>
+              <p>Dedi Kurniawan still has 8 days.</p>
+            </div>
+          </article>
+        </div>
+      </section>
+      <section class="section">
+        <h2>Decided in July</h2>
+        <div class="requests">
+          <article class="request">
+            <div>
+              <h3>Lestari Wibowo</h3>
+              <p>Fri 6 August, 1 day</p>
+            </div>
+            <p><span class="status status-rejected">Rejected</span></p>
+          </article>
+          <article class="request">
+            <div>
+              <h3>Slamet</h3>
+              <p>Wed 4 – Thu 5 August, 2 days</p>
+            </div>
+            <p><span class="status status-approved">Approved</span></p>
+          </article>
+          <article class="request">
+            <div>
+              <h3>Yohanes Tan</h3>
+              <p>Mon 30 August – Fri 3 September, 5 days</p>
+            </div>
+            <p><span class="status status-approved">Approved</span></p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <aside class="panel" aria-label="Your team">
+      <h2 id="overlap-title">Both away on Thu 12 August</h2>
+      <p class="soft" id="overlap-note" role="status">If you approve both requests</p>
+      <table class="team-week my-3">
+        <caption class="sr-only">Who is away from Monday 9 to Friday 13 August</caption>
+        <thead>
+          <tr>
+            <td></td>
+            <th scope="col">Mon <b>9</b></th>
+            <th scope="col">Tue <b>10</b></th>
+            <th scope="col">Wed <b>11</b></th>
+            <th scope="col" class="is-shared">Thu <b>12</b></th>
+            <th scope="col">Fri <b>13</b></th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr data-week-of="Suharti">
+            <th scope="row">Suharti</th>
+            <td class="is-away">Away</td>
+            <td class="is-away">Away</td>
+            <td class="is-away">Away</td>
+            <td class="is-away is-shared">Away</td>
+            <td class="is-away">Away</td>
+          </tr>
+          <tr data-week-of="Dedi Kurniawan">
+            <th scope="row">Dedi Kurniawan</th>
+            <td class="is-in">In</td>
+            <td class="is-in">In</td>
+            <td class="is-in">In</td>
+            <td class="is-away is-shared">Away</td>
+            <td class="is-in">In</td>
+          </tr>
+        </tbody>
+      </table>
+      <div class="panel-section">
+        <h3>Your team</h3>
+        <ol class="line line-list" aria-label="Reporting line, from the top">
+          <li class="plate plate-decides"><b>You decide</b> <span>Budi Santoso, Warehouse Supervisor</span></li>
+          <li class="reports" aria-label="Direct reports">
+            <ul>
+              <li><b>Agung Nugroho</b> <span>Warehouse Operator</span></li>
+              <li><b>Dedi Kurniawan</b> <span>Driver</span></li>
+              <li><b>Lestari Wibowo</b> <span>Packing Operator</span></li>
+              <li><b>Sari Wulandari</b> <span>Packing Line Lead</span></li>
+              <li><b>Slamet</b> <span>Security Officer</span></li>
+              <li><b>Suharti</b> <span>Packing Operator</span></li>
+              <li><b>Yohanes Tan</b> <span>Driver</span></li>
+            </ul>
+          </li>
+        </ol>
+      </div>
+    </aside>
+  </body>
+</html>

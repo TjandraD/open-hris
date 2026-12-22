@@ -48,7 +48,11 @@ Run `bin/ci` before you push. It runs:
 | Vision, specifications, glossary, roadmap, data model | [Wiki](https://github.com/TjandraD/open-hris/wiki) |
 | README, CONTRIBUTING, LICENSE, CLAUDE.md | Repository |
 | Architecture decision records | [docs/adr](docs/adr/README.md) |
+| Screens and design system | [design/](design), [DESIGN.md](DESIGN.md) |
+| Screenshots of the screens | Wiki |
 
 The wiki is a separate git repository. A pull request cannot change the code and a specification together. Update the wiki page when your change alters behaviour, and say so in the pull request.
+
+The screens live in `design/`, and [DESIGN.md](DESIGN.md) holds the design rules. The wiki shows a screenshot of each screen in `images/`. When you change a screen, replace its screenshot in the wiki.
 
 Write in simple English. Use the terms in the [Glossary](https://github.com/TjandraD/open-hris/wiki/Glossary).

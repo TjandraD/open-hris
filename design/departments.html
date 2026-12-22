@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Departments · PT Sinar Contoh</title>
+    <link rel="stylesheet" href="assets/design.css">
+    <script src="assets/design.js"></script>
+  </head>
+  <body class="app app-list">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="rail">
+      <div class="rail-company">
+        <strong>PT Sinar Contoh</strong>
+        <a class="rail-text-link" href="choose-company.html">Switch company</a>
+      </div>
+      <button class="rail-toggle" type="button" aria-expanded="false" aria-controls="rail-menu"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg> Menu</button>
+      <div class="rail-menu" id="rail-menu">
+        <nav aria-label="Main">
+          <a class="rail-link" href="employees.html">Employees</a>
+          <a class="rail-link" href="leave-requests.html">Leave <span class="rail-count"><span data-waiting>6</span> <span class="sr-only">waiting</span></span></a>
+          <a class="rail-link" href="leave-types.html">Leave types</a>
+          <a class="rail-link" href="departments.html" aria-current="page">Departments</a>
+          <a class="rail-link" href="positions.html">Positions</a>
+          <a class="rail-link" href="public-holidays.html">Public holidays</a>
+          <a class="rail-link" href="import-start.html">Import</a>
+          <a class="rail-link" href="invitations.html">Invitations</a>
+        </nav>
+        <div class="rail-user">
+          <a class="rail-link" role="link" aria-disabled="true">My leave</a>
+          <strong>Maya Kusuma</strong>
+          <span>HR admin</span>
+          <a class="rail-text-link" href="sign-in.html">Sign out</a>
+        </div>
+      </div>
+    </header>
+    <main class="main" id="content">
+<div class="page-head">
+<h1>Departments</h1>
+<div class="actions">
+<a class="button lg:hidden" href="#add">Add department</a>
+</div>
+</div>
+<p class="soft mt-1" data-summary>5 departments, 248 active employees.</p><div class="table-area mt-3">
+<table class="table table-select table-sticky table-roomy">
+<caption class="sr-only">Departments. Choose one to rename it.</caption>
+<thead><tr><th scope="col">Department</th><th scope="col" class="number">Active employees</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="row-link" href="#finance" aria-current="true">Finance</a></th><td class="number">14</td></tr>
+<tr><th scope="row"><a class="row-link" href="#hr-and-general-affairs">HR and General Affairs</a></th><td class="number">9</td></tr>
+<tr><th scope="row"><a class="row-link" href="#operations">Operations</a></th><td class="number">22</td></tr>
+<tr><th scope="row"><a class="row-link" href="#transport">Transport</a></th><td class="number">61</td></tr>
+<tr><th scope="row"><a class="row-link" href="#warehouse">Warehouse</a></th><td class="number">142</td></tr>
+</tbody>
+</table>
+</div>
+<p class="soft mt-4">Departments are one flat list. An <a class="link" href="import-start.html">import</a> uses these names and does not add new ones.</p>
+    </main>
+    <aside class="panel" aria-label="The selected department">
+<a class="back-link panel-back" href="#"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4m5-5-5 5 5 5"/></svg> Departments</a>
+<div class="contents" data-panel>
+<h2 tabindex="-1">Finance</h2>
+<p class="mt-1"><a class="link" href="employees.html?department=Finance">See 14 active employees</a></p>
+<form class="form mt-4" data-record="finance" novalidate>
+<div class="field">
+<label for="rename">Name</label>
+<input class="input" id="rename" type="text" name="name" value="Finance" autocomplete="off" required>
+</div>
+<p class="field-error" id="rename-problem" role="alert" hidden><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v4.75m0 2.75v.01"/></svg> <span></span></p>
+<div class="actions"><button class="button button-primary" type="submit">Save name</button></div>
+<p class="notice" role="status" hidden></p>
+</form>
+<div class="panel-section mt-4" data-people>
+<h3>4 of 14 employees</h3>
+<ul class="grid gap-2">
+<li><strong>Fitri Handayani</strong> <span class="block small soft">Accountant</span></li>
+<li><strong>Gilang Permana</strong> <span class="block small soft">Accounts Clerk</span></li>
+<li><strong>Novi Astuti</strong> <span class="block small soft">Payroll Clerk</span></li>
+<li><strong>Putri Ayu Kencana Ningsih</strong> <span class="block small soft">Payroll Officer</span></li>
+</ul>
+</div>
+</div>
+<section class="panel-section mt-4" id="add">
+<h3>Add a department</h3>
+<form class="form" data-add novalidate>
+<div class="field">
+<label for="new-name">Name</label>
+<input class="input" id="new-name" type="text" name="name" value="" autocomplete="off" required>
+</div>
+<p class="field-error" id="new-name-problem" role="alert" hidden><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v4.75m0 2.75v.01"/></svg> <span></span></p>
+<div class="actions"><button class="button" type="submit">Add department</button></div>
+<p class="notice" role="status" hidden></p>
+</form>
+</section>
+    </aside>
+    <script type="application/json" id="page-data">
+{"kind": "department", "filter": "department", "records": [{"id": "finance", "name": "Finance", "count": 14, "people": [["Fitri Handayani", "Accountant"], ["Gilang Permana", "Accounts Clerk"], ["Novi Astuti", "Payroll Clerk"], ["Putri Ayu Kencana Ningsih", "Payroll Officer"]]}, {"id": "hr-and-general-affairs", "name": "HR and General Affairs", "count": 9, "people": [["Hendra Gunawan", "HR and General Affairs Manager"], ["Maya Kusuma", "HR Officer"], ["Tini", "Cleaner"]]}, {"id": "operations", "name": "Operations", "count": 22, "people": [["Agus Prasetyo", "Operations Director"]]}, {"id": "transport", "name": "Transport", "count": 61, "people": [["Dewi Anggraini", "Dispatcher"], ["Eko Saputra", "Driver"], ["Gede Arimbawa", "Driver"], ["Iwan Setiawan", "Vehicle Mechanic"]]}, {"id": "warehouse", "name": "Warehouse", "count": 142, "people": [["Agung Nugroho", "Warehouse Operator"], ["Budi Santoso", "Warehouse Supervisor"], ["Dedi Kurniawan", "Driver"], ["Lestari Wibowo", "Packing Operator"]]}]}
+    </script>
+  </body>
+</html>
