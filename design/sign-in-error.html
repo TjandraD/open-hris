@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Sign in · open-hris</title>
+    <link rel="stylesheet" href="assets/design.css">
+    <script src="assets/design.js"></script>
+  </head>
+  <body class="">
+    <main class="door" id="content">
+      <p class="door-name">open-hris</p>
+      <div class="door-plate">
+        <h1>Sign in</h1>
+        <div class="notice notice-error" role="alert">
+          <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v4.75m0 2.75v.01"/></svg>
+          <div>
+            <p><strong>The email or the password is wrong</strong></p>
+            <p>Check both, then try again.</p>
+          </div>
+        </div>
+        <form class="grid gap-4" action="choose-company.html">
+          <div class="field">
+            <label for="email">Email</label>
+            <input class="input" id="email" type="email" name="email" autocomplete="username" value="maya.kusuma@contoh.example" required>
+          </div>
+          <div class="field">
+            <label for="password">Password</label>
+            <input class="input" id="password" type="password" name="password" autocomplete="current-password" required>
+          </div>
+          <button class="button button-primary" type="submit">Sign in</button>
+        </form>
+      </div>
+      <p>Accounts are by invitation. If you need one, ask your HR admin.</p>
+    </main>
+  </body>
+</html>

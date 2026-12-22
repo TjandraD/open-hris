@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My leave · PT Sinar Contoh</title>
+    <link rel="stylesheet" href="assets/design.css">
+    <script src="assets/design.js"></script>
+  </head>
+  <body class="app app-staff">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="rail">
+      <div class="rail-company">
+        <strong>PT Sinar Contoh</strong>
+      </div>
+      <div class="rail-menu">
+        <nav aria-label="Main">
+          <a class="rail-link" href="my-leave-empty.html" aria-current="page">My leave</a>
+          <a class="rail-link" role="link" aria-disabled="true">My record</a>
+        </nav>
+        <div class="rail-user">
+          <strong>Gilang Permana</strong>
+          <span>Accounts Clerk</span>
+          <a class="rail-text-link" href="sign-in.html">Sign out</a>
+        </div>
+      </div>
+    </header>
+    <main class="main" id="content">
+      <div class="page-head">
+        <h1>My leave</h1>
+        <div class="actions max-lg:hidden">
+          <a class="button button-primary" href="request-leave.html?person=gilang-permana">Request leave</a>
+        </div>
+      </div>
+      <section class="mt-4" aria-labelledby="balance">
+        <h2 id="balance">Annual leave 2027: 12 days</h2>
+        <p class="lead mt-1">Your balance is the sum of the rows below.</p>
+        <table class="ledger ledger-page mt-3">
+          <caption class="sr-only">How the balance came to be</caption>
+          <thead>
+            <tr><th scope="col">What changed</th><th scope="col" class="number">Days</th><th scope="col" class="number">Balance</th></tr>
+          </thead>
+          <tbody>
+            <tr><th scope="row">Granted for 2027 <small>1 March, your hire date</small></th><td class="number">+12</td><td class="number">12</td></tr>
+          </tbody>
+          <tbody>
+            <tr class="total"><th scope="row" colspan="2">Balance</th><td class="number">12</td></tr>
+          </tbody>
+        </table>
+      </section>
+      <div class="thumb-bar mt-3 lg:hidden">
+        <a class="button button-primary" href="request-leave.html?person=gilang-permana">Request leave</a>
+      </div>
+      <section class="section">
+        <h2>Requests</h2>
+        <div class="notice">
+          <p><strong>No requests yet.</strong></p>
+          <p>When you request leave, it shows here with its status. Weekends and public holidays do not count.</p>
+        </div>
+      </section>
+    </main>
+    <aside class="panel" aria-label="Who decides your leave">
+      <h2>Who decides your leave</h2>
+      <ol class="line line-list" aria-label="Reporting line, from the top">
+<li class="plate plate-decides"><b>Fitri Handayani decides</b> <span>Accountant, your manager</span></li>
+<li class="plate plate-person" aria-current="true"><b>Gilang Permana</b> <span>Accounts Clerk</span></li>
+</ol>
+      <div class="panel-section">
+        <h3>How your balance works</h3>
+        <p>Your balance changes only when a request is approved or HR adds a correction. Nobody can edit a row.</p>
+      </div>
+    </aside>
+  </body>
+</html>

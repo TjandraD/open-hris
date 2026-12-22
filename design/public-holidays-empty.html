@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Public holidays 2028 · PT Sinar Contoh</title>
+    <link rel="stylesheet" href="assets/design.css">
+    <script src="assets/design.js"></script>
+  </head>
+  <body class="app">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="rail">
+      <div class="rail-company">
+        <strong>PT Sinar Contoh</strong>
+        <a class="rail-text-link" href="choose-company.html">Switch company</a>
+      </div>
+      <button class="rail-toggle" type="button" aria-expanded="false" aria-controls="rail-menu"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg> Menu</button>
+      <div class="rail-menu" id="rail-menu">
+        <nav aria-label="Main">
+          <a class="rail-link" href="employees.html">Employees</a>
+          <a class="rail-link" href="leave-requests.html">Leave <span class="rail-count"><span data-waiting>6</span> <span class="sr-only">waiting</span></span></a>
+          <a class="rail-link" href="leave-types.html">Leave types</a>
+          <a class="rail-link" href="departments.html">Departments</a>
+          <a class="rail-link" href="positions.html">Positions</a>
+          <a class="rail-link" href="public-holidays.html" aria-current="page">Public holidays</a>
+          <a class="rail-link" href="import-start.html">Import</a>
+          <a class="rail-link" href="invitations.html">Invitations</a>
+        </nav>
+        <div class="rail-user">
+          <a class="rail-link" role="link" aria-disabled="true">My leave</a>
+          <strong>Maya Kusuma</strong>
+          <span>HR admin</span>
+          <a class="rail-text-link" href="sign-in.html">Sign out</a>
+        </div>
+      </div>
+    </header>
+    <main class="main" id="content">
+<div class="page-head">
+<h1>Public holidays</h1>
+<div class="actions">
+<nav class="segments" aria-label="Year"><a href="public-holidays.html">2027</a><a href="public-holidays-empty.html" aria-current="page">2028</a></nav>
+<a class="button lg:hidden" href="#add">Add holiday</a>
+</div>
+</div>
+<div class="notice mt-4" data-empty>
+<h2>No public holidays in 2028 yet</h2>
+<p class="mt-2">Without this list, every working day counts as leave.</p>
+</div>
+<div class="table-area mt-3" id="holiday-table" hidden>
+<table class="table table-select table-roomy">
+<caption class="sr-only">Public holidays in 2028</caption>
+<thead><tr><th scope="col">Holiday</th><th scope="col" class="drop">Date</th><th scope="col" class="drop">Note</th></tr></thead>
+<tbody></tbody>
+</table>
+</div>
+<section class="section" data-empty>
+<h2>What that costs</h2>
+<p>A request for Monday 14 to Friday 18 August 2028 counts 5 days. With 17 August on the list, it counts 4.</p>
+<div class="table-area mt-3">
+<ol class="strip" aria-label="14 to 18 August 2028 with 17 August on the list">
+<li class="day day-counted">Mon <b>14</b> Day 1</li>
+<li class="day day-counted">Tue <b>15</b> Day 2</li>
+<li class="day day-counted">Wed <b>16</b> Day 3</li>
+<li class="day">Thu <b>17</b> Holiday</li>
+<li class="day day-counted">Fri <b>18</b> Day 4</li>
+</ol>
+</div>
+<p class="mt-4">Dates that move each year, such as Idul Fitri and Nyepi, are entered by hand. The <a class="link" href="public-holidays.html">2027 list</a> shows the fixed dates.</p>
+</section>
+    </main>
+    <aside class="panel" aria-label="Add a holiday">
+<div class="contents" id="add">
+<h2>Add a holiday</h2>
+<div class="mt-3">
+<form class="form" data-add novalidate>
+<div class="form-pair">
+<div><div class="field">
+<label for="new-date">Date</label>
+<input class="input" id="new-date" type="date" name="date" value="" min="2028-01-01" max="2028-12-31" required>
+</div>
+<p class="field-error" id="new-date-problem" role="alert" hidden><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v4.75m0 2.75v.01"/></svg> <span></span></p></div>
+<div class="field">
+<label for="new-name">Name</label>
+<input class="input" id="new-name" type="text" name="name" value="" autocomplete="off" required>
+</div>
+</div>
+<div class="actions"><button class="button button-primary" type="submit">Add holiday</button></div>
+<p class="notice" role="status" hidden></p>
+</form>
+</div>
+</div>
+    </aside>
+    <script type="application/json" id="page-data">
+{"kind": "holiday", "records": []}
+    </script>
+  </body>
+</html>

@@ -1,0 +1,459 @@
+{
+  "schemaVersion": 2,
+  "generatedAt": "2026-12-22T10:05:22+00:00",
+  "title": "Design System: open-hris",
+  "extensions": {
+    "colorMeta": {
+      "board": {
+        "role": "primary",
+        "displayName": "Board green",
+        "canonical": "oklch(0.34 0.07 168)",
+        "tonalRamp": [
+          "oklch(0.15 0.042 168)",
+          "oklch(0.26 0.07 168)",
+          "oklch(0.38 0.07 168)",
+          "oklch(0.5 0.07 168)",
+          "oklch(0.62 0.07 168)",
+          "oklch(0.74 0.07 168)",
+          "oklch(0.86 0.07 168)",
+          "oklch(0.95 0.042 168)"
+        ]
+      },
+      "board-hover": {
+        "role": "primary",
+        "displayName": "Board hover",
+        "canonical": "oklch(0.41 0.075 168)",
+        "tonalRamp": [
+          "oklch(0.15 0.045 168)",
+          "oklch(0.26 0.075 168)",
+          "oklch(0.38 0.075 168)",
+          "oklch(0.5 0.075 168)",
+          "oklch(0.62 0.075 168)",
+          "oklch(0.74 0.075 168)",
+          "oklch(0.86 0.075 168)",
+          "oklch(0.95 0.045 168)"
+        ]
+      },
+      "board-active": {
+        "role": "primary",
+        "displayName": "Board active",
+        "canonical": "oklch(0.27 0.06 168)",
+        "tonalRamp": [
+          "oklch(0.15 0.036 168)",
+          "oklch(0.26 0.06 168)",
+          "oklch(0.38 0.06 168)",
+          "oklch(0.5 0.06 168)",
+          "oklch(0.62 0.06 168)",
+          "oklch(0.74 0.06 168)",
+          "oklch(0.86 0.06 168)",
+          "oklch(0.95 0.036 168)"
+        ]
+      },
+      "board-line": {
+        "role": "primary",
+        "displayName": "On-board line",
+        "canonical": "oklch(0.5 0.07 168)",
+        "tonalRamp": [
+          "oklch(0.15 0.042 168)",
+          "oklch(0.26 0.07 168)",
+          "oklch(0.38 0.07 168)",
+          "oklch(0.5 0.07 168)",
+          "oklch(0.62 0.07 168)",
+          "oklch(0.74 0.07 168)",
+          "oklch(0.86 0.07 168)",
+          "oklch(0.95 0.042 168)"
+        ]
+      },
+      "board-text": {
+        "role": "primary",
+        "displayName": "On-board text",
+        "canonical": "oklch(0.92 0.03 168)",
+        "tonalRamp": [
+          "oklch(0.15 0.018 168)",
+          "oklch(0.26 0.03 168)",
+          "oklch(0.38 0.03 168)",
+          "oklch(0.5 0.03 168)",
+          "oklch(0.62 0.03 168)",
+          "oklch(0.74 0.03 168)",
+          "oklch(0.86 0.03 168)",
+          "oklch(0.95 0.018 168)"
+        ]
+      },
+      "paper": {
+        "role": "neutral",
+        "displayName": "Paper",
+        "canonical": "oklch(1 0 0)",
+        "tonalRamp": [
+          "oklch(0.15 0.0 0)",
+          "oklch(0.26 0.0 0)",
+          "oklch(0.38 0.0 0)",
+          "oklch(0.5 0.0 0)",
+          "oklch(0.62 0.0 0)",
+          "oklch(0.74 0.0 0)",
+          "oklch(0.86 0.0 0)",
+          "oklch(0.95 0.0 0)"
+        ]
+      },
+      "tint": {
+        "role": "neutral",
+        "displayName": "Tint",
+        "canonical": "oklch(0.965 0.012 168)",
+        "tonalRamp": [
+          "oklch(0.15 0.007 168)",
+          "oklch(0.26 0.012 168)",
+          "oklch(0.38 0.012 168)",
+          "oklch(0.5 0.012 168)",
+          "oklch(0.62 0.012 168)",
+          "oklch(0.74 0.012 168)",
+          "oklch(0.86 0.012 168)",
+          "oklch(0.95 0.007 168)"
+        ]
+      },
+      "selected": {
+        "role": "neutral",
+        "displayName": "Selected",
+        "canonical": "oklch(0.93 0.035 168)",
+        "tonalRamp": [
+          "oklch(0.15 0.021 168)",
+          "oklch(0.26 0.035 168)",
+          "oklch(0.38 0.035 168)",
+          "oklch(0.5 0.035 168)",
+          "oklch(0.62 0.035 168)",
+          "oklch(0.74 0.035 168)",
+          "oklch(0.86 0.035 168)",
+          "oklch(0.95 0.021 168)"
+        ]
+      },
+      "line": {
+        "role": "neutral",
+        "displayName": "Line",
+        "canonical": "oklch(0.88 0.015 168)",
+        "tonalRamp": [
+          "oklch(0.15 0.009 168)",
+          "oklch(0.26 0.015 168)",
+          "oklch(0.38 0.015 168)",
+          "oklch(0.5 0.015 168)",
+          "oklch(0.62 0.015 168)",
+          "oklch(0.74 0.015 168)",
+          "oklch(0.86 0.015 168)",
+          "oklch(0.95 0.009 168)"
+        ]
+      },
+      "edge": {
+        "role": "neutral",
+        "displayName": "Edge",
+        "canonical": "oklch(0.58 0.035 168)",
+        "tonalRamp": [
+          "oklch(0.15 0.021 168)",
+          "oklch(0.26 0.035 168)",
+          "oklch(0.38 0.035 168)",
+          "oklch(0.5 0.035 168)",
+          "oklch(0.62 0.035 168)",
+          "oklch(0.74 0.035 168)",
+          "oklch(0.86 0.035 168)",
+          "oklch(0.95 0.021 168)"
+        ]
+      },
+      "ink": {
+        "role": "neutral",
+        "displayName": "Ink",
+        "canonical": "oklch(0.22 0.02 168)",
+        "tonalRamp": [
+          "oklch(0.15 0.012 168)",
+          "oklch(0.26 0.02 168)",
+          "oklch(0.38 0.02 168)",
+          "oklch(0.5 0.02 168)",
+          "oklch(0.62 0.02 168)",
+          "oklch(0.74 0.02 168)",
+          "oklch(0.86 0.02 168)",
+          "oklch(0.95 0.012 168)"
+        ]
+      },
+      "ink-soft": {
+        "role": "neutral",
+        "displayName": "Soft ink",
+        "canonical": "oklch(0.44 0.025 168)",
+        "tonalRamp": [
+          "oklch(0.15 0.015 168)",
+          "oklch(0.26 0.025 168)",
+          "oklch(0.38 0.025 168)",
+          "oklch(0.5 0.025 168)",
+          "oklch(0.62 0.025 168)",
+          "oklch(0.74 0.025 168)",
+          "oklch(0.86 0.025 168)",
+          "oklch(0.95 0.015 168)"
+        ]
+      },
+      "waiting": {
+        "role": "status",
+        "displayName": "Waiting gold",
+        "canonical": "oklch(0.84 0.15 85)",
+        "tonalRamp": [
+          "oklch(0.15 0.09 85)",
+          "oklch(0.26 0.15 85)",
+          "oklch(0.38 0.15 85)",
+          "oklch(0.5 0.15 85)",
+          "oklch(0.62 0.15 85)",
+          "oklch(0.74 0.15 85)",
+          "oklch(0.86 0.15 85)",
+          "oklch(0.95 0.09 85)"
+        ]
+      },
+      "waiting-edge": {
+        "role": "status",
+        "displayName": "Waiting ring",
+        "canonical": "oklch(0.55 0.12 75)",
+        "tonalRamp": [
+          "oklch(0.15 0.072 75)",
+          "oklch(0.26 0.12 75)",
+          "oklch(0.38 0.12 75)",
+          "oklch(0.5 0.12 75)",
+          "oklch(0.62 0.12 75)",
+          "oklch(0.74 0.12 75)",
+          "oklch(0.86 0.12 75)",
+          "oklch(0.95 0.072 75)"
+        ]
+      },
+      "error": {
+        "role": "status",
+        "displayName": "Error red",
+        "canonical": "oklch(0.48 0.16 28)",
+        "tonalRamp": [
+          "oklch(0.15 0.096 28)",
+          "oklch(0.26 0.16 28)",
+          "oklch(0.38 0.16 28)",
+          "oklch(0.5 0.16 28)",
+          "oklch(0.62 0.16 28)",
+          "oklch(0.74 0.16 28)",
+          "oklch(0.86 0.16 28)",
+          "oklch(0.95 0.096 28)"
+        ]
+      },
+      "error-tint": {
+        "role": "status",
+        "displayName": "Error tint",
+        "canonical": "oklch(0.965 0.016 28)",
+        "tonalRamp": [
+          "oklch(0.15 0.01 28)",
+          "oklch(0.26 0.016 28)",
+          "oklch(0.38 0.016 28)",
+          "oklch(0.5 0.016 28)",
+          "oklch(0.62 0.016 28)",
+          "oklch(0.74 0.016 28)",
+          "oklch(0.86 0.016 28)",
+          "oklch(0.95 0.01 28)"
+        ]
+      }
+    },
+    "typographyMeta": {
+      "3xl": {
+        "displayName": "text-3xl",
+        "purpose": "Page title."
+      },
+      "2xl": {
+        "displayName": "text-2xl",
+        "purpose": "Section and panel titles."
+      },
+      "xl": {
+        "displayName": "text-xl",
+        "purpose": "Sub-headings, lead text, day numbers, ledger total."
+      },
+      "lg": {
+        "displayName": "text-lg",
+        "purpose": "Buttons, fields, rail links, names."
+      },
+      "base": {
+        "displayName": "text-base",
+        "purpose": "Body text; 1rem on staff screens."
+      },
+      "sm": {
+        "displayName": "text-sm",
+        "purpose": "Smallest text on any screen."
+      }
+    },
+    "shadows": [],
+    "motion": [
+      {
+        "name": "ease-board",
+        "value": "cubic-bezier(0.16, 1, 0.3, 1)",
+        "purpose": "Reporting line redraw, 260ms; off with reduced motion."
+      },
+      {
+        "name": "state",
+        "value": "150ms",
+        "purpose": "Hover and press colour changes (rows 120ms)."
+      }
+    ],
+    "breakpoints": [
+      {
+        "name": "form-pair",
+        "value": "26rem"
+      },
+      {
+        "name": "sm",
+        "value": "40rem"
+      },
+      {
+        "name": "lg",
+        "value": "64rem"
+      },
+      {
+        "name": "xl",
+        "value": "80rem"
+      }
+    ]
+  },
+  "components": [
+    {
+      "name": "Primary Button",
+      "kind": "button",
+      "description": "One for each task.",
+      "html": "<button class=\"ds-bp\">Approve 4 days</button>",
+      "css": ".ds-bp{font-family:'Barlow',ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;justify-content:center;min-height:2.5rem;padding:.4375rem 1rem;font-size:1rem;font-weight:500;line-height:1.25;border:1.5px solid var(--color-board,oklch(0.34 0.07 168));border-radius:5px;cursor:pointer;transition:background-color 150ms;color:var(--color-paper,oklch(1 0 0));background:var(--color-board,oklch(0.34 0.07 168))}.ds-bp:hover{background:var(--color-board-hover,oklch(0.41 0.075 168))}.ds-bp:active{background:var(--color-board-active,oklch(0.27 0.06 168))}.ds-bp:focus-visible{outline:2.5px solid var(--color-board,oklch(0.34 0.07 168));outline-offset:2px}",
+      "refersTo": "button-primary"
+    },
+    {
+      "name": "Secondary Button",
+      "kind": "button",
+      "description": "The other choice.",
+      "html": "<button class=\"ds-b\">Reject</button>",
+      "css": ".ds-b{font-family:'Barlow',ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;display:inline-flex;align-items:center;justify-content:center;min-height:2.5rem;padding:.4375rem 1rem;font-size:1rem;font-weight:500;line-height:1.25;border:1.5px solid var(--color-board,oklch(0.34 0.07 168));border-radius:5px;cursor:pointer;transition:background-color 150ms;color:var(--color-board,oklch(0.34 0.07 168));background:var(--color-paper,oklch(1 0 0))}.ds-b:hover{background:var(--color-selected,oklch(0.93 0.035 168))}.ds-b:active{color:var(--color-paper,oklch(1 0 0));background:var(--color-board-active,oklch(0.27 0.06 168))}.ds-b:focus-visible{outline:2.5px solid var(--color-board,oklch(0.34 0.07 168));outline-offset:2px}",
+      "refersTo": "button"
+    },
+    {
+      "name": "Field with error",
+      "kind": "input",
+      "description": "Label above, reason below.",
+      "html": "<div class=\"ds-f\"><label>End date</label><input class=\"ds-i\" aria-invalid=\"true\" value=\"29 September\"><p>This is 8 days. You can request up to 6 days. Choose an earlier end date.</p></div>",
+      "css": ".ds-f{font-family:'Barlow',ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;display:grid;gap:.3125rem;color:var(--color-ink,oklch(0.22 0.02 168));font-weight:500}.ds-f label{font-weight:600}.ds-i{font:inherit;font-size:1rem;min-height:2.5rem;padding:.4375rem .75rem;border:1px solid var(--color-edge,oklch(0.58 0.035 168));border-radius:5px}.ds-i[aria-invalid=true]{border:2px solid var(--color-error,oklch(0.48 0.16 28))}.ds-i:focus-visible{outline:2.5px solid var(--color-board,oklch(0.34 0.07 168));outline-offset:0}.ds-f p{margin:0;color:var(--color-error,oklch(0.48 0.16 28));font-weight:600}",
+      "refersTo": "input"
+    },
+    {
+      "name": "Rail",
+      "kind": "nav",
+      "description": "Navigation; the current page is a paper block.",
+      "html": "<nav class=\"ds-r\"><a href=\"#\" aria-current=\"page\">Employees</a><a href=\"#\">Leave <b>6</b></a></nav>",
+      "css": ".ds-r{font-family:'Barlow',ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;display:grid;gap:.125rem;width:13rem;padding:.875rem;background:var(--color-board,oklch(0.34 0.07 168))}.ds-r a{display:flex;justify-content:space-between;padding:.5625rem .625rem;border-radius:5px;color:var(--color-paper,oklch(1 0 0));font-weight:500;text-decoration:none}.ds-r a:hover{background:var(--color-board-hover,oklch(0.41 0.075 168))}.ds-r a:active{background:var(--color-board-active,oklch(0.27 0.06 168))}.ds-r a[aria-current]{background:var(--color-paper,oklch(1 0 0));color:var(--color-board,oklch(0.34 0.07 168))}.ds-r a:focus-visible{outline:2.5px solid var(--color-paper,oklch(1 0 0));outline-offset:2px}",
+      "refersTo": "rail-link-current"
+    },
+    {
+      "name": "Reporting line",
+      "kind": "custom",
+      "description": "Who decides, the person, direct reports.",
+      "html": "<ol class=\"ds-l\"><li class=\"ds-d\"><b>Budi Santoso</b><span>Warehouse Supervisor. Decides leave requests.</span></li><li class=\"ds-p\"><b>Suharti</b><span>Packing Operator</span></li></ol>",
+      "css": ".ds-l{font-family:'Barlow',ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;display:grid;gap:1.125rem;margin:0;padding:0;list-style:none}.ds-l li{position:relative;padding:.4375rem .75rem .5rem;border:1.5px solid var(--color-board,oklch(0.34 0.07 168));border-radius:5px;line-height:1.3}.ds-l b,.ds-l span{display:block}.ds-l b{font-weight:600}.ds-l span{font-size:.875rem}.ds-d{background:var(--color-board,oklch(0.34 0.07 168));color:var(--color-paper,oklch(1 0 0))}.ds-d span{color:var(--color-board-text,oklch(0.92 0.03 168))}.ds-p{background:var(--color-selected,oklch(0.93 0.035 168));color:var(--color-ink,oklch(0.22 0.02 168))}.ds-p::before{content:'';position:absolute;left:1.5rem;bottom:calc(100% + 1.5px);width:2px;height:1.125rem;background:var(--color-board,oklch(0.34 0.07 168))}",
+      "refersTo": "plate-decides"
+    },
+    {
+      "name": "Statuses",
+      "kind": "chip",
+      "description": "Shape and words for each status.",
+      "html": "<p class=\"ds-s\"><span class=\"ds-w\">Waiting for HR</span><span class=\"ds-a\">Approved</span></p>",
+      "css": ".ds-s{font-family:'Barlow',ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;display:flex;gap:1.25rem;color:var(--color-ink,oklch(0.22 0.02 168));font-weight:500}.ds-s span::before{content:'';display:inline-block;width:.9375rem;height:.9375rem;margin-right:.4375rem;border-radius:50%;vertical-align:-.125rem}.ds-w::before{box-sizing:border-box;background:var(--color-waiting,oklch(0.84 0.15 85));border:1.5px solid var(--color-waiting-edge,oklch(0.55 0.12 75))}.ds-s .ds-a::before{content:'\\2713';color:var(--color-paper,oklch(1 0 0));background:var(--color-board,oklch(0.34 0.07 168));font-size:.625rem;text-align:center;line-height:.9375rem}"
+    },
+    {
+      "name": "Choice",
+      "kind": "input",
+      "description": "Radio or checkbox; the whole label is the target.",
+      "html": "<label class=\"ds-c\"><input type=\"checkbox\" checked> Monday</label>",
+      "css": ".ds-c{font-family:'Barlow',ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;display:flex;gap:.625rem;min-height:2.5rem;padding:.5rem .75rem;border:1px solid var(--color-edge,oklch(0.58 0.035 168));border-radius:5px;background:var(--color-paper,oklch(1 0 0));color:var(--color-ink,oklch(0.22 0.02 168));font-weight:500;cursor:pointer}.ds-c:hover{border-color:var(--color-board,oklch(0.34 0.07 168))}.ds-c:has(:checked){border-color:var(--color-board,oklch(0.34 0.07 168));background:var(--color-selected,oklch(0.93 0.035 168))}.ds-c:focus-within{outline:2.5px solid var(--color-board,oklch(0.34 0.07 168));outline-offset:2px}.ds-c input{width:1.125rem;height:1.125rem;accent-color:var(--color-board,oklch(0.34 0.07 168))}",
+      "refersTo": "choice"
+    },
+    {
+      "name": "Error notice",
+      "kind": "card",
+      "description": "Result first, then the reason.",
+      "html": "<div class=\"ds-n\"><strong>Your request was not sent</strong><p>It asks for 8 days, and you can request up to 6.</p></div>",
+      "css": ".ds-n{font-family:'Barlow',ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;padding:.75rem .875rem;border:1.5px solid var(--color-error,oklch(0.48 0.16 28));border-radius:5px;background:var(--color-error-tint,oklch(0.965 0.016 28));color:var(--color-error,oklch(0.48 0.16 28));font-weight:500}.ds-n p{margin:.25rem 0 0;color:var(--color-ink,oklch(0.22 0.02 168))}"
+    },
+    {
+      "name": "Date strip",
+      "kind": "custom",
+      "description": "Counted days are solid; days off are dashed.",
+      "html": "<ol class=\"ds-ds\"><li class=\"ds-on\">Mon<b>16</b>Day 1</li><li>Tue<b>17</b>Holiday</li></ol>",
+      "css": ".ds-ds{font-family:'Barlow',ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;display:flex;gap:.25rem;margin:0;padding:0;list-style:none}.ds-ds li{width:5rem;padding:.25rem;text-align:center;font-size:.875rem;color:var(--color-ink-soft,oklch(0.44 0.025 168));border:1.5px dashed var(--color-edge,oklch(0.58 0.035 168));border-radius:5px}.ds-ds b{display:block;font-size:1.125rem}.ds-ds .ds-on{color:var(--color-ink,oklch(0.22 0.02 168));border:1.5px solid var(--color-board,oklch(0.34 0.07 168))}"
+    },
+    {
+      "name": "Ledger",
+      "kind": "custom",
+      "description": "The balance as a sum.",
+      "html": "<table class=\"ds-lg\"><tr><th>Granted for 2027</th><td>+12</td></tr><tr><th>This request</th><td>&minus;4</td></tr><tr class=\"ds-t\"><th>Balance if you approve</th><td>8</td></tr></table>",
+      "css": ".ds-lg{font-family:'Barlow',ui-sans-serif,system-ui,sans-serif;font-variant-numeric:tabular-nums;width:100%;border-collapse:collapse;color:var(--color-ink,oklch(0.22 0.02 168))}.ds-lg th,.ds-lg td{padding:.1875rem 0;font-weight:500;text-align:left}.ds-lg td{text-align:right}.ds-lg .ds-t>*{padding-top:.375rem;border-top:2px solid var(--color-board,oklch(0.34 0.07 168));font-size:1.125rem;font-weight:600}"
+    }
+  ],
+  "narrative": {
+    "northStar": "The Office Board",
+    "overview": "open-hris looks like the staff board in an office lobby, made operable. The screen always draws who a person is, who they answer to and who decides. It never hides these facts in a form field.\n\nThe mood is calm, plain and exact, like a well-made official form. Deep enamel green holds the navigation and the primary action. The work area is pure white. A pale green second surface holds the detail panel. The system refuses the grey admin panel with one blue accent, crowded forms with tiny grey text, menus inside menus, and large empty screens.",
+    "keyCharacteristics": [
+      "A drawn reporting line, with right angles only.",
+      "One typeface, Barlow, with tabular figures.",
+      "5px corners, green outlines and no shadows.",
+      "The reason sits beside the number.",
+      "HR screens are dense and made for a desk first. Staff screens are simple and made for a phone first."
+    ],
+    "rules": [
+      {
+        "name": "The Gold Waits Rule",
+        "body": "Gold means \"waiting\" and nothing else.",
+        "section": "colors"
+      },
+      {
+        "name": "The Red Is Wrong Rule",
+        "body": "Red means an error and nothing else. Do not use it for Reject, Terminate or a low balance.",
+        "section": "colors"
+      },
+      {
+        "name": "The Never Colour Alone Rule",
+        "body": "Each status has its own shape and its own words. An error has an icon and a sentence. A selected segment also gets a heavier weight.",
+        "section": "colors"
+      },
+      {
+        "name": "The 14px Floor Rule",
+        "body": "No text is below 14px (`text-sm`). The theme removes `text-xs`.",
+        "section": "typography"
+      },
+      {
+        "name": "The Visible Selection Rule",
+        "body": "A hidden row is never the selection, so it is never actionable. When a filter hides the selected row, the first visible row takes the panel. With no visible row, the panel offers other ways to search. When the address names a hidden row, the filters lift.",
+        "section": "layout"
+      },
+      {
+        "name": "The 44px Rule",
+        "body": "Below 64rem, buttons, fields, filters, segments, the menu button and stand-alone links give a touch target of 44px (2.75rem).",
+        "section": "layout"
+      },
+      {
+        "name": "The Effect Above The Button Rule",
+        "body": "The effect of an action stands directly above its button. After a save, a full form shows the result, and its form, warnings and button go away.",
+        "section": "components"
+      },
+      {
+        "name": "The Right Angle Rule",
+        "body": "Connectors are vertical or horizontal only.",
+        "section": "components"
+      },
+      {
+        "name": "The Named End Rule",
+        "body": "Every line ends at a named person, or at \"You decide\" when the signed-in person decides. That plate says why. No line leads to a blank.",
+        "section": "components"
+      }
+    ],
+    "dos": [
+      "**Do** show the reason beside every balance, status and refusal.",
+      "**Do** say the effect before the user acts (\"the balance goes from 11 to 6\").",
+      "**Do** keep the company name visible at the top of the rail.",
+      "**Do** give each status a shape and words.",
+      "**Do** underline a name that leads to a person.",
+      "**Do** import `app/assets/tailwind/theme.css` for tokens. It is the single source."
+    ],
+    "donts": [
+      "**Don't** use gold for anything except waiting.",
+      "**Don't** use red for anything except errors.",
+      "**Don't** set text below 14px.",
+      "**Don't** add shadows.",
+      "**Don't** draw diagonal or curved connectors.",
+      "**Don't** leave a hidden row selected or actionable.",
+      "**Don't** build crowded forms, tiny grey text, menus inside menus or empty screens."
+    ]
+  }
+}

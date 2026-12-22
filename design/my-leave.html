@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>My leave · PT Sinar Contoh</title>
+    <link rel="stylesheet" href="assets/design.css">
+    <script src="assets/design.js"></script>
+  </head>
+  <body class="app app-staff">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="rail">
+      <div class="rail-company">
+        <strong>PT Sinar Contoh</strong>
+      </div>
+      <div class="rail-menu">
+        <nav aria-label="Main">
+          <a class="rail-link" href="my-leave.html" aria-current="page">My leave</a>
+          <a class="rail-link" href="my-record.html">My record</a>
+        </nav>
+        <div class="rail-user">
+          <strong>Suharti</strong>
+          <span>Packing Operator</span>
+          <a class="rail-text-link" href="sign-in.html">Sign out</a>
+        </div>
+      </div>
+    </header>
+    <main class="main" id="content">
+      <div class="page-head">
+        <h1>My leave</h1>
+        <div class="actions max-lg:hidden">
+          <a class="button button-primary" href="request-leave.html">Request leave</a>
+        </div>
+      </div>
+      <section class="mt-4" aria-labelledby="balance">
+        <h2 id="balance">Annual leave 2027: 11 days</h2>
+        <p class="lead mt-1">You can request up to 6 days, because 5 days wait for Budi Santoso.</p>
+        <table class="ledger ledger-page mt-3">
+          <caption class="sr-only">How the balance came to be</caption>
+          <thead>
+            <tr>
+              <th scope="col">What changed</th>
+              <th scope="col" class="number">Days</th>
+              <th scope="col" class="number">Balance</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row">Granted for 2027 <small>4 January, your hire date</small></th>
+              <td class="number">+12</td>
+              <td class="number">12</td>
+            </tr>
+            <tr>
+              <th scope="row">Leave taken <small>10 – 11 May</small></th>
+              <td class="number">−2</td>
+              <td class="number">10</td>
+            </tr>
+            <tr>
+              <th scope="row">Adjustment by HR <small>3 June. Correction agreed with employee</small></th>
+              <td class="number">+1</td>
+              <td class="number">11</td>
+            </tr>
+          </tbody>
+          <tbody>
+            <tr class="total">
+              <th scope="row" colspan="2">Balance</th>
+              <td class="number">11</td>
+            </tr>
+            <tr class="after">
+              <th scope="row"><span class="status status-waiting">9 – 13 August, not decided yet</span></th>
+              <td class="number">−5</td>
+              <td class="number"></td>
+            </tr>
+            <tr class="after font-semibold">
+              <th scope="row" colspan="2"><strong>You can request up to</strong></th>
+              <td class="number"><strong>6</strong></td>
+            </tr>
+          </tbody>
+        </table>
+        <p class="soft mt-2">Days that wait for a decision stay in your balance, but you cannot request them twice.</p>
+      </section>
+      <div class="thumb-bar mt-3 lg:hidden">
+        <a class="button button-primary" href="request-leave.html">Request leave</a>
+      </div>
+      <section class="section">
+        <h2>Requests</h2>
+        <div class="requests">
+          <article class="request">
+            <h3>Mon 9 – Fri 13 August</h3>
+            <p class="number">5 days</p>
+            <p><span class="status status-waiting">Waiting for Budi Santoso</span></p>
+            <a class="link" role="link" aria-disabled="true">Cancel request</a>
+          </article>
+          <article class="request">
+            <h3>Fri 18 June</h3>
+            <p class="number">1 day</p>
+            <p><span class="status status-cancelled">Cancelled</span></p>
+          </article>
+          <article class="request">
+            <h3>Mon 10 – Tue 11 May</h3>
+            <p class="number">2 days</p>
+            <p><span class="status status-approved">Approved</span></p>
+          </article>
+        </div>
+      </section>
+    </main>
+    <aside class="panel" aria-label="Who decides your leave">
+      <h2>Who decides your leave</h2>
+      <ol class="line line-list" aria-label="Reporting line, from the top">
+        <li class="plate plate-decides"><b>Budi Santoso decides</b> <span>Warehouse Supervisor, your manager</span></li>
+        <li class="plate plate-person" aria-current="true"><b>Suharti</b> <span>Packing Operator</span></li>
+      </ol>
+      <div class="panel-section">
+        <h3>How your balance works</h3>
+        <p>Your balance is the sum of the rows in the list. Nobody can edit a row. A correction adds a new one.</p>
+      </div>
+    </aside>
+  </body>
+</html>

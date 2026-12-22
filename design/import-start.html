@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Import employees · PT Sinar Contoh</title>
+    <link rel="stylesheet" href="assets/design.css">
+    <script src="assets/design.js"></script>
+  </head>
+  <body class="app">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="rail">
+      <div class="rail-company">
+        <strong>PT Sinar Contoh</strong>
+        <a class="rail-text-link" href="choose-company.html">Switch company</a>
+      </div>
+      <button class="rail-toggle" type="button" aria-expanded="false" aria-controls="rail-menu"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg> Menu</button>
+      <div class="rail-menu" id="rail-menu">
+        <nav aria-label="Main">
+          <a class="rail-link" href="employees.html">Employees</a>
+          <a class="rail-link" href="leave-requests.html">Leave <span class="rail-count"><span data-waiting>6</span> <span class="sr-only">waiting</span></span></a>
+          <a class="rail-link" href="leave-types.html">Leave types</a>
+          <a class="rail-link" href="departments.html">Departments</a>
+          <a class="rail-link" href="positions.html">Positions</a>
+          <a class="rail-link" href="public-holidays.html">Public holidays</a>
+          <a class="rail-link" href="import-start.html" aria-current="page">Import</a>
+          <a class="rail-link" href="invitations.html">Invitations</a>
+        </nav>
+        <div class="rail-user">
+          <a class="rail-link" role="link" aria-disabled="true">My leave</a>
+          <strong>Maya Kusuma</strong>
+          <span>HR admin</span>
+          <a class="rail-text-link" href="sign-in.html">Sign out</a>
+        </div>
+      </div>
+    </header>
+    <main class="main" id="content">
+<div class="page-head">
+<h1>Import employees</h1>
+</div>
+<div class="notice mt-3" id="ready-notice" hidden>
+<p><strong>employees-august.csv is ready. Nothing is saved yet.</strong></p>
+<p class="mt-3"><a class="button button-primary" href="import-ready.html">See the result</a></p>
+</div>
+<ol class="prose-list list-decimal mt-3">
+<li><a class="link" href="assets/employees-template.csv" download>Download the template</a>.</li>
+<li>Fill in one row for each employee.</li>
+<li>Upload the file. open-hris checks every row before it saves anything.</li>
+</ol>
+<section class="section">
+<h2>The 12 columns</h2>
+<div class="table-area">
+<table class="table table-roomy">
+<caption class="sr-only">Columns of the import template</caption>
+<thead><tr><th scope="col">Column</th><th scope="col" class="drop">What to enter</th><th scope="col" class="drop">Rule</th></tr></thead>
+<tbody>
+<tr><th scope="row"><strong class="wrap-anywhere">employee_<wbr>number</strong><small class="fold">A number that no employee has. Must be new</small></th><td class="drop">A number that no employee has</td><td class="drop">Must be new</td></tr>
+<tr><th scope="row"><strong class="wrap-anywhere">name</strong><small class="fold">The full name. </small></th><td class="drop">The full name</td><td class="drop"></td></tr>
+<tr><th scope="row"><strong class="wrap-anywhere">email</strong><small class="fold">An email address. </small></th><td class="drop">An email address</td><td class="drop"></td></tr>
+<tr><th scope="row"><strong class="wrap-anywhere">phone</strong><small class="fold">A phone number. </small></th><td class="drop">A phone number</td><td class="drop"></td></tr>
+<tr><th scope="row"><strong class="wrap-anywhere">address</strong><small class="fold">The home address. </small></th><td class="drop">The home address</td><td class="drop"></td></tr>
+<tr><th scope="row"><strong class="wrap-anywhere">date_<wbr>of_<wbr>birth</strong><small class="fold">A date, such as 1996-03-12. </small></th><td class="drop">A date, such as 1996-03-12</td><td class="drop"></td></tr>
+<tr><th scope="row"><strong class="wrap-anywhere">national_<wbr>id_<wbr>number</strong><small class="fold">The national ID number. </small></th><td class="drop">The national ID number</td><td class="drop"></td></tr>
+<tr><th scope="row"><strong class="wrap-anywhere">emergency_<wbr>contact</strong><small class="fold">Name, relation and phone number. </small></th><td class="drop">Name, relation and phone number</td><td class="drop"></td></tr>
+<tr><th scope="row"><strong class="wrap-anywhere">hired_<wbr>on</strong><small class="fold">The hire date, such as 2027-08-30. </small></th><td class="drop">The hire date, such as 2027-08-30</td><td class="drop"></td></tr>
+<tr><th scope="row"><strong class="wrap-anywhere">department</strong><small class="fold">The name of a <a class="link" href="departments.html">department</a>. <strong>Must already exist</strong></small></th><td class="drop">The name of a <a class="link" href="departments.html">department</a></td><td class="drop"><strong>Must already exist</strong></td></tr>
+<tr><th scope="row"><strong class="wrap-anywhere">position</strong><small class="fold">The title of a <a class="link" href="positions.html">position</a>. <strong>Must already exist</strong></small></th><td class="drop">The title of a <a class="link" href="positions.html">position</a></td><td class="drop"><strong>Must already exist</strong></td></tr>
+<tr><th scope="row"><strong class="wrap-anywhere">manager_<wbr>employee_<wbr>number</strong><small class="fold">The number of an employee, here or in the file. <strong>Must exist, or be in the file</strong></small></th><td class="drop">The number of an employee, here or in the file</td><td class="drop"><strong>Must exist, or be in the file</strong></td></tr>
+</tbody>
+</table>
+</div>
+<p class="soft mt-3">Write dates as year, month, day: 2027-08-30.</p>
+</section>
+    </main>
+    <aside class="panel" aria-label="Upload the file">
+<h2>Upload the file</h2>
+<form class="form mt-3" id="upload-form" action="import-checking.html">
+<div class="field">
+<label for="file">CSV file</label>
+<input class="input input-file" id="file" type="file" name="file" accept=".csv,text/csv">
+<p class="field-hint">CSV only.</p>
+</div>
+</form>
+<ul class="prose-list my-4">
+<li><strong>It only creates employees.</strong> It never updates one.</li>
+<li><strong>All rows or none.</strong> One error stops the whole file.</li>
+<li><strong>Nobody receives an invitation.</strong></li>
+<li><strong>The file is deleted</strong> within 24 hours.</li>
+</ul>
+<div class="panel-section">
+<h3>Departments and positions come first</h3>
+<p>An import does not add them. Check <a class="link" href="departments.html">Departments</a> and <a class="link" href="positions.html">Positions</a> before you fill in the file.</p>
+</div>
+<div class="panel-foot">
+<p class="mb-2">The check saves no employee. You confirm after it.</p>
+<div class="decision"><button class="button button-primary" type="submit" form="upload-form">Upload and check</button></div>
+</div>
+    </aside>
+  </body>
+</html>

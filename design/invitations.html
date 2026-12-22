@@ -1,0 +1,214 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Invitations · PT Sinar Contoh</title>
+    <link rel="stylesheet" href="assets/design.css">
+    <script src="assets/design.js"></script>
+  </head>
+  <body class="app">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="rail">
+      <div class="rail-company">
+        <strong>PT Sinar Contoh</strong>
+        <a class="rail-text-link" href="choose-company.html">Switch company</a>
+      </div>
+      <button class="rail-toggle" type="button" aria-expanded="false" aria-controls="rail-menu"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg> Menu</button>
+      <div class="rail-menu" id="rail-menu">
+        <nav aria-label="Main">
+          <a class="rail-link" href="employees.html">Employees</a>
+          <a class="rail-link" href="leave-requests.html">Leave <span class="rail-count"><span data-waiting>6</span> <span class="sr-only">waiting</span></span></a>
+          <a class="rail-link" href="leave-types.html">Leave types</a>
+          <a class="rail-link" href="departments.html">Departments</a>
+          <a class="rail-link" href="positions.html">Positions</a>
+          <a class="rail-link" href="public-holidays.html">Public holidays</a>
+          <a class="rail-link" href="import-start.html">Import</a>
+          <a class="rail-link" href="invitations.html" aria-current="page">Invitations</a>
+        </nav>
+        <div class="rail-user">
+          <a class="rail-link" role="link" aria-disabled="true">My leave</a>
+          <strong>Maya Kusuma</strong>
+          <span>HR admin</span>
+          <a class="rail-text-link" href="sign-in.html">Sign out</a>
+        </div>
+      </div>
+    </header>
+    <main class="main" id="content">
+<div class="page-head">
+<h1>Invitations</h1>
+<div class="actions">
+<a class="button lg:hidden" href="#invite">Invite a person</a>
+</div>
+</div>
+<p class="soft mt-1">3 wait for an answer. An invitation is the only way to join.</p>
+<div class="table-area mt-3">
+<table class="table table-sticky table-roomy">
+<caption class="sr-only">Invitations to PT Sinar Contoh, waiting first</caption>
+<thead>
+<tr><th scope="col">Email</th><th scope="col" class="drop">Role</th><th scope="col" class="drop">Employee</th><th scope="col" class="drop drop-first">Sent</th><th scope="col">Status</th></tr>
+</thead>
+<tbody>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">eko.saputra<wbr>@contoh.example</strong><small class="fold">Employee · Eko Saputra · Sent 28 July</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Eko Saputra</td>
+<td class="drop drop-first whitespace-nowrap">28 July</td>
+<td><span class="status status-waiting">Waiting</span><small>Expires 4 August</small></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">ratna<wbr>@contoh.example</strong><small class="fold">HR admin · No employee record · Sent 27 July</small></th>
+<td class="drop whitespace-nowrap">HR admin</td>
+<td class="drop"><span class="soft">No employee record</span></td>
+<td class="drop drop-first whitespace-nowrap">27 July</td>
+<td><span class="status status-waiting">Waiting</span><small>Expires 3 August</small></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">gilang.permana<wbr>@contoh.example</strong><small class="fold">Employee · Gilang Permana · Sent 26 July</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Gilang Permana</td>
+<td class="drop drop-first whitespace-nowrap">26 July</td>
+<td><span class="status status-waiting">Waiting</span><small>Expires 2 August</small></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">joko<wbr>@contoh.example</strong><small class="fold">Employee · Joko · Sent 12 July</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Joko</td>
+<td class="drop drop-first whitespace-nowrap">12 July</td>
+<td><span class="status status-cancelled whitespace-nowrap">Expired 19 July</span><small><a class="link" href="invitations.html?email=joko@contoh.example#invite" data-again="joko@contoh.example">Send a new invitation<span class="sr-only"> to Joko</span></a></small></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">suharti<wbr>@contoh.example</strong><small class="fold">Employee · Suharti · Sent 14 June</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Suharti</td>
+<td class="drop drop-first whitespace-nowrap">14 June</td>
+<td><span class="status status-approved">Accepted</span></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">fitri.handayani<wbr>@contoh.example</strong><small class="fold">Employee · Fitri Handayani · Sent 11 June</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Fitri Handayani</td>
+<td class="drop drop-first whitespace-nowrap">11 June</td>
+<td><span class="status status-approved">Accepted</span></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">lestari.wibowo<wbr>@contoh.example</strong><small class="fold">Employee · Lestari Wibowo · Sent 10 June</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Lestari Wibowo</td>
+<td class="drop drop-first whitespace-nowrap">10 June</td>
+<td><span class="status status-approved">Accepted</span></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">rina.maharani<wbr>@contoh.example</strong><small class="fold">Employee · Rina Maharani · Sent 9 June</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Rina Maharani</td>
+<td class="drop drop-first whitespace-nowrap">9 June</td>
+<td><span class="status status-approved">Accepted</span></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">putri.ayu<wbr>@contoh.example</strong><small class="fold">Employee · Putri Ayu Kencana Ningsih · Sent 8 June</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Putri Ayu Kencana Ningsih</td>
+<td class="drop drop-first whitespace-nowrap">8 June</td>
+<td><span class="status status-approved">Accepted</span></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">dedi.kurniawan<wbr>@contoh.example</strong><small class="fold">Employee · Dedi Kurniawan · Sent 7 June</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Dedi Kurniawan</td>
+<td class="drop drop-first whitespace-nowrap">7 June</td>
+<td><span class="status status-approved">Accepted</span></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">wayan.sudarma<wbr>@contoh.example</strong><small class="fold">Employee · Wayan Sudarma · Sent 4 June</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Wayan Sudarma</td>
+<td class="drop drop-first whitespace-nowrap">4 June</td>
+<td><span class="status status-approved">Accepted</span></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">slamet<wbr>@contoh.example</strong><small class="fold">Employee · Slamet · Sent 3 June</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Slamet</td>
+<td class="drop drop-first whitespace-nowrap">3 June</td>
+<td><span class="status status-approved">Accepted</span></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">yohanes.tan<wbr>@contoh.example</strong><small class="fold">Employee · Yohanes Tan · Sent 3 June</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Yohanes Tan</td>
+<td class="drop drop-first whitespace-nowrap">3 June</td>
+<td><span class="status status-approved">Accepted</span></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">budi.santoso<wbr>@contoh.example</strong><small class="fold">Employee · Budi Santoso · Sent 2 June</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Budi Santoso</td>
+<td class="drop drop-first whitespace-nowrap">2 June</td>
+<td><span class="status status-approved">Accepted</span></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">hendra.gunawan<wbr>@contoh.example</strong><small class="fold">Employee · Hendra Gunawan · Sent 1 June</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Hendra Gunawan</td>
+<td class="drop drop-first whitespace-nowrap">1 June</td>
+<td><span class="status status-approved">Accepted</span></td>
+</tr>
+<tr>
+<th scope="row"><strong class="wrap-anywhere @min-[39rem]:whitespace-nowrap @min-[39rem]:[&>wbr]:hidden">agus.prasetyo<wbr>@contoh.example</strong><small class="fold">Employee · Agus Prasetyo · Sent 1 June</small></th>
+<td class="drop whitespace-nowrap">Employee</td>
+<td class="drop">Agus Prasetyo</td>
+<td class="drop drop-first whitespace-nowrap">1 June</td>
+<td><span class="status status-approved">Accepted</span></td>
+</tr>
+</tbody>
+</table>
+</div>
+    </main>
+    <aside class="panel" aria-label="Invite a person">
+<div class="contents" id="invite">
+<h2>Invite a person</h2>
+<form class="form mt-3" id="invite-form" action="invitations.html" novalidate>
+<div class="field">
+<label for="email">Email</label>
+<input class="input" id="email" type="email" name="email" value="" autocomplete="off" required>
+</div>
+<p class="field-error" id="email-problem" role="alert" hidden><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v4.75m0 2.75v.01"/></svg> <span></span></p>
+<fieldset class="field">
+<legend>Role</legend>
+<label class="choice">
+<input type="radio" name="role" value="employee" checked>
+<span><strong>Employee</strong> <small>Sees their own record and requests leave.</small></span>
+</label>
+<label class="choice">
+<input type="radio" name="role" value="hr_admin">
+<span><strong>HR admin</strong> <small>Manages employees, leave and holidays, and sees personal data.</small></span>
+</label>
+</fieldset>
+<div class="field">
+<label for="employee">Employee record (optional)</label>
+<span class="select">
+<select class="input" id="employee" name="employee" >
+<option value="" selected>No employee record</option>
+<option value="Gede Arimbawa">Gede Arimbawa</option>
+<option value="Iwan Setiawan">Iwan Setiawan</option>
+<option value="Komang Sriasih">Komang Sriasih</option>
+<option value="Mulyono">Mulyono</option>
+<option value="Samsul">Samsul</option>
+</select>
+<svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7.5 5 5 5-5"/></svg>
+</span>
+</div>
+</form>
+</div>
+<div class="panel-foot">
+<p class="notice mb-3" id="invite-sent" role="status" hidden></p>
+<p class="mb-2">The link works for 7 days, until <strong>Thursday 5 August</strong>.</p>
+<div class="decision"><button class="button button-primary" type="submit" form="invite-form">Send invitation</button></div>
+</div>
+    </aside>
+    <script type="application/json" id="page-data">
+{"members": ["suharti@contoh.example", "rina.maharani@contoh.example", "dedi.kurniawan@contoh.example", "budi.santoso@contoh.example", "hendra.gunawan@contoh.example", "fitri.handayani@contoh.example", "lestari.wibowo@contoh.example", "putri.ayu@contoh.example", "wayan.sudarma@contoh.example", "slamet@contoh.example", "yohanes.tan@contoh.example", "agus.prasetyo@contoh.example"]}
+    </script>
+  </body>
+</html>

@@ -1,0 +1,393 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Employees · PT Sinar Contoh</title>
+    <link rel="stylesheet" href="assets/design.css">
+    <script src="assets/design.js"></script>
+  </head>
+  <body class="app app-list">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="rail">
+      <div class="rail-company">
+        <strong>PT Sinar Contoh</strong>
+        <a class="rail-text-link" href="choose-company.html">Switch company</a>
+      </div>
+      <button class="rail-toggle" type="button" aria-expanded="false" aria-controls="rail-menu"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg> Menu</button>
+      <div class="rail-menu" id="rail-menu">
+        <nav aria-label="Main">
+          <a class="rail-link" href="employees.html" aria-current="page">Employees</a>
+          <a class="rail-link" href="leave-requests.html">Leave <span class="rail-count"><span data-waiting>6</span> <span class="sr-only">waiting</span></span></a>
+          <a class="rail-link" href="leave-types.html">Leave types</a>
+          <a class="rail-link" href="departments.html">Departments</a>
+          <a class="rail-link" href="positions.html">Positions</a>
+          <a class="rail-link" href="public-holidays.html">Public holidays</a>
+          <a class="rail-link" href="import-start.html">Import</a>
+          <a class="rail-link" href="invitations.html">Invitations</a>
+        </nav>
+        <div class="rail-user">
+          <a class="rail-link" role="link" aria-disabled="true">My leave</a>
+          <strong>Maya Kusuma</strong>
+          <span>HR admin</span>
+          <a class="rail-text-link" href="sign-in.html">Sign out</a>
+        </div>
+      </div>
+    </header>
+    <main class="main" id="content">
+      <div class="page-head">
+        <h1>Employees</h1>
+        <div class="actions">
+          <a class="button" href="import-start.html">Import</a>
+          <a class="button button-primary" href="add-employee.html">Add employee</a>
+        </div>
+      </div>
+      <form class="filters" id="employee-filters" action="employees.html" role="search">
+        <label class="filter filter-search">
+          <span>Name</span>
+          <input type="search" name="name" value="" autocomplete="off">
+          <button class="button" type="submit">Search</button>
+        </label>
+        <label class="filter">
+          <span>Department</span>
+          <span class="select">
+            <select name="department">
+              <option value="">All</option>
+              <option>Finance</option>
+              <option>HR and General Affairs</option>
+              <option>Operations</option>
+              <option>Transport</option>
+              <option>Warehouse</option>
+            </select>
+            <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7.5 5 5 5-5"/></svg>
+          </span>
+        </label>
+        <label class="filter">
+          <span>Position</span>
+          <span class="select">
+            <select name="position">
+              <option value="">All</option>
+              <option>Operations Director</option>
+              <option>HR and General Affairs Manager</option>
+              <option>Finance Manager</option>
+              <option>Warehouse Supervisor</option>
+              <option>Transport Supervisor</option>
+              <option>HR Officer</option>
+              <option>Payroll Officer</option>
+              <option>Payroll Clerk</option>
+              <option>Accountant</option>
+              <option>Accounts Clerk</option>
+              <option>Dispatcher</option>
+              <option>Transport Clerk</option>
+              <option>Vehicle Mechanic</option>
+              <option>Driver</option>
+              <option>Security Officer</option>
+              <option>Packing Line Lead</option>
+              <option>Packing Operator</option>
+              <option>Warehouse Operator</option>
+              <option>Cleaner</option>
+            </select>
+            <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7.5 5 5 5-5"/></svg>
+          </span>
+        </label>
+        <label class="filter">
+          <span>Status</span>
+          <span class="select">
+            <select name="status">
+              <option>Active</option>
+              <option>Terminated</option>
+              <option value="">All</option>
+            </select>
+            <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7.5 5 5 5-5"/></svg>
+          </span>
+        </label>
+        <button class="button" type="button" id="clear-position" hidden>Clear position</button>
+      </form>
+      <div class="table-area" id="employee-table">
+        <table class="table table-select table-sticky table-employees">
+          <caption class="sr-only">Employees. Choose a name to see the reporting line.</caption>
+          <thead>
+            <tr>
+              <th scope="col" class="name">Name and number</th>
+              <th scope="col" class="drop position">Position and department</th>
+              <th scope="col" class="drop">Manager</th>
+              <th scope="col" class="drop drop-first">Hired</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <th scope="row"><a class="row-link" href="#agung-nugroho">Agung Nugroho</a> <small>SC-0098<span class="fold">Warehouse Operator, Warehouse</span></small></th>
+              <td class="drop">Warehouse Operator <small>Warehouse</small></td>
+              <td class="drop">Budi Santoso</td>
+              <td class="drop drop-first whitespace-nowrap">4 Sep 2023</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#agus-prasetyo">Agus Prasetyo</a> <small>SC-0001<span class="fold">Operations Director, Operations</span></small></th>
+              <td class="drop">Operations Director <small>Operations</small></td>
+              <td class="drop"><span class="soft">No manager</span></td>
+              <td class="drop drop-first whitespace-nowrap">2 Mar 2015</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#budi-santoso" aria-current="true">Budi Santoso</a> <small>SC-0014<span class="fold">Warehouse Supervisor, Warehouse</span></small></th>
+              <td class="drop">Warehouse Supervisor <small>Warehouse</small></td>
+              <td class="drop">Agus Prasetyo</td>
+              <td class="drop drop-first whitespace-nowrap">6 Jun 2016</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#dedi-kurniawan">Dedi Kurniawan</a> <small>SC-0052<span class="fold">Driver, Warehouse</span></small></th>
+              <td class="drop">Driver <small>Warehouse</small></td>
+              <td class="drop">Budi Santoso</td>
+              <td class="drop drop-first whitespace-nowrap">3 Feb 2020</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#dewi-anggraini">Dewi Anggraini</a> <small>SC-0061<span class="fold">Dispatcher, Transport</span></small></th>
+              <td class="drop">Dispatcher <small>Transport</small></td>
+              <td class="drop">Wayan Sudarma</td>
+              <td class="drop drop-first whitespace-nowrap">5 Oct 2020</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#eko-saputra">Eko Saputra</a> <small>SC-0073<span class="fold">Driver, Transport</span></small></th>
+              <td class="drop">Driver <small>Transport</small></td>
+              <td class="drop">Wayan Sudarma</td>
+              <td class="drop drop-first whitespace-nowrap">1 Nov 2021</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#fitri-handayani">Fitri Handayani</a> <small>SC-0038<span class="fold">Accountant, Finance</span></small></th>
+              <td class="drop">Accountant <small>Finance</small></td>
+              <td class="drop">Rina Maharani</td>
+              <td class="drop drop-first whitespace-nowrap">9 Jul 2018</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#gede-arimbawa">Gede Arimbawa</a> <small>SC-0079<span class="fold">Driver, Transport</span></small></th>
+              <td class="drop">Driver <small>Transport</small></td>
+              <td class="drop">Wayan Sudarma</td>
+              <td class="drop drop-first whitespace-nowrap">4 Apr 2022</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#gilang-permana">Gilang Permana</a> <small>SC-0126<span class="fold">Accounts Clerk, Finance</span></small></th>
+              <td class="drop">Accounts Clerk <small>Finance</small></td>
+              <td class="drop">Fitri Handayani</td>
+              <td class="drop drop-first whitespace-nowrap">1 Mar 2027</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#hendra-gunawan">Hendra Gunawan</a> <small>SC-0003<span class="fold">HR and General Affairs Manager, HR and General Affairs</span></small></th>
+              <td class="drop">HR and General Affairs Manager <small>HR and General Affairs</small></td>
+              <td class="drop">Agus Prasetyo</td>
+              <td class="drop drop-first whitespace-nowrap">1 Jun 2015</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#iwan-setiawan">Iwan Setiawan</a> <small>SC-0044<span class="fold">Vehicle Mechanic, Transport</span></small></th>
+              <td class="drop">Vehicle Mechanic <small>Transport</small></td>
+              <td class="drop">Wayan Sudarma</td>
+              <td class="drop drop-first whitespace-nowrap">4 Mar 2019</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#joko">Joko</a> <small>SC-0085<span class="fold">Driver, Transport</span></small></th>
+              <td class="drop">Driver <small>Transport</small></td>
+              <td class="drop">Wayan Sudarma</td>
+              <td class="drop drop-first whitespace-nowrap">3 Oct 2022</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#komang-sriasih">Komang Sriasih</a> <small>SC-0092<span class="fold">Dispatcher, Transport</span></small></th>
+              <td class="drop">Dispatcher <small>Transport</small></td>
+              <td class="drop">Wayan Sudarma</td>
+              <td class="drop drop-first whitespace-nowrap">6 Feb 2023</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#lestari-wibowo">Lestari Wibowo</a> <small>SC-0058<span class="fold">Packing Operator, Warehouse</span></small></th>
+              <td class="drop">Packing Operator <small>Warehouse</small></td>
+              <td class="drop">Budi Santoso</td>
+              <td class="drop drop-first whitespace-nowrap">13 Jul 2020</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#maya-kusuma">Maya Kusuma</a> <small>SC-0067<span class="fold">HR Officer, HR and General Affairs</span></small></th>
+              <td class="drop">HR Officer <small>HR and General Affairs</small></td>
+              <td class="drop">Hendra Gunawan</td>
+              <td class="drop drop-first whitespace-nowrap">7 Jun 2021</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#mulyono">Mulyono</a> <small>SC-0096<span class="fold">Driver, Transport</span></small></th>
+              <td class="drop">Driver <small>Transport</small></td>
+              <td class="drop">Wayan Sudarma</td>
+              <td class="drop drop-first whitespace-nowrap">3 Jul 2023</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#novi-astuti">Novi Astuti</a> <small>SC-0109<span class="fold">Payroll Clerk, Finance</span></small></th>
+              <td class="drop">Payroll Clerk <small>Finance</small></td>
+              <td class="drop">Putri Ayu Kencana Ningsih</td>
+              <td class="drop drop-first whitespace-nowrap">3 Jun 2025</td>
+            </tr>
+            <tr hidden>
+              <th scope="row"><a class="row-link" href="#nur-aini">Nur Aini</a> <small>SC-0029 · Terminated 30 June 2027<span class="fold">Packing Operator, Warehouse</span></small></th>
+              <td class="drop">Packing Operator <small>Warehouse</small></td>
+              <td class="drop">Budi Santoso</td>
+              <td class="drop drop-first whitespace-nowrap">6 May 2019</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#nurhayati">Nurhayati</a> <small>SC-0103<span class="fold">Transport Clerk, Transport</span></small></th>
+              <td class="drop">Transport Clerk <small>Transport</small></td>
+              <td class="drop">Wayan Sudarma</td>
+              <td class="drop drop-first whitespace-nowrap">5 Aug 2024</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#putri-ayu-kencana-ningsih">Putri Ayu Kencana Ningsih</a> <small>SC-0027<span class="fold">Payroll Officer, Finance</span></small></th>
+              <td class="drop">Payroll Officer <small>Finance</small></td>
+              <td class="drop">Rina Maharani</td>
+              <td class="drop drop-first whitespace-nowrap">4 Sep 2017</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#rina-maharani">Rina Maharani</a> <small>SC-0006<span class="fold">Finance Manager, Finance</span></small></th>
+              <td class="drop">Finance Manager <small>Finance</small></td>
+              <td class="drop">Agus Prasetyo</td>
+              <td class="drop drop-first whitespace-nowrap">4 Jan 2016</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#samsul">Samsul</a> <small>SC-0112<span class="fold">Driver, Transport</span></small></th>
+              <td class="drop">Driver <small>Transport</small></td>
+              <td class="drop">Wayan Sudarma</td>
+              <td class="drop drop-first whitespace-nowrap">1 Sep 2025</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#sari-wulandari">Sari Wulandari</a> <small>SC-0088<span class="fold">Packing Line Lead, Warehouse</span></small></th>
+              <td class="drop">Packing Line Lead <small>Warehouse</small></td>
+              <td class="drop">Budi Santoso</td>
+              <td class="drop drop-first whitespace-nowrap">1 Aug 2022</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#slamet">Slamet</a> <small>SC-0031<span class="fold">Security Officer, Warehouse</span></small></th>
+              <td class="drop">Security Officer <small>Warehouse</small></td>
+              <td class="drop">Budi Santoso</td>
+              <td class="drop drop-first whitespace-nowrap">5 Feb 2018</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#suharti">Suharti</a> <small>SC-0117<span class="fold">Packing Operator, Warehouse</span></small></th>
+              <td class="drop">Packing Operator <small>Warehouse</small></td>
+              <td class="drop">Budi Santoso</td>
+              <td class="drop drop-first whitespace-nowrap">4 Jan 2027</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#tini">Tini</a> <small>SC-0105<span class="fold">Cleaner, HR and General Affairs</span></small></th>
+              <td class="drop">Cleaner <small>HR and General Affairs</small></td>
+              <td class="drop">Hendra Gunawan</td>
+              <td class="drop drop-first whitespace-nowrap">2 Dec 2024</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#tono-wijaya">Tono Wijaya</a> <small>SC-0131<span class="fold">Driver, Transport</span></small></th>
+              <td class="drop">Driver <small>Transport</small></td>
+              <td class="drop">Wayan Sudarma</td>
+              <td class="drop drop-first whitespace-nowrap">5 Apr 2027</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#wayan-sudarma">Wayan Sudarma</a> <small>SC-0019<span class="fold">Transport Supervisor, Transport</span></small></th>
+              <td class="drop">Transport Supervisor <small>Transport</small></td>
+              <td class="drop">Agus Prasetyo</td>
+              <td class="drop drop-first whitespace-nowrap">3 Oct 2016</td>
+            </tr>
+            <tr>
+              <th scope="row"><a class="row-link" href="#yohanes-tan">Yohanes Tan</a> <small>SC-0045<span class="fold">Driver, Warehouse</span></small></th>
+              <td class="drop">Driver <small>Warehouse</small></td>
+              <td class="drop">Budi Santoso</td>
+              <td class="drop drop-first whitespace-nowrap">1 Apr 2019</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <section class="notice mt-4" id="no-results" hidden>
+        <h2 id="searched">No employee matches these filters</h2>
+        <p class="mt-2">Check the spelling, or search for part of a name. The search reads names only.</p>
+        <p class="mt-4"><a class="button button-primary" id="clear-search" href="employees.html">Clear search</a></p>
+      </section>
+      <div class="table-foot">
+        <p id="employee-count" role="status">1–28 of 248 employees</p>
+        <div class="actions" id="pages">
+          <button class="button" type="button" disabled>Previous</button>
+          <a class="button" role="link" aria-disabled="true">Next page</a>
+        </div>
+      </div>
+    </main>
+    <aside class="panel" aria-label="Details">
+      <a class="back-link panel-back" href="#"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4m5-5-5 5 5 5"/></svg> Employees</a>
+      <div class="contents" data-panel>
+        <h2 tabindex="-1">Budi Santoso</h2>
+        <p class="soft">Warehouse Supervisor, Warehouse</p>
+        <ol class="line line-list" aria-label="Reporting line, from the top">
+          <li class="plate plate-decides"><b><a href="#agus-prasetyo">Agus Prasetyo</a></b> <span>Operations Director. Decides leave requests.</span></li>
+          <li class="plate plate-person" aria-current="true"><b>Budi Santoso</b> <span>Warehouse Supervisor</span></li>
+          <li class="reports" aria-label="Direct reports">
+            <ul>
+              <li><a href="#agung-nugroho">Agung Nugroho</a> <span>Warehouse Operator</span></li>
+              <li><a href="#dedi-kurniawan">Dedi Kurniawan</a> <span>Driver</span></li>
+              <li><a href="#lestari-wibowo">Lestari Wibowo</a> <span>Packing Operator</span></li>
+              <li><a href="#sari-wulandari">Sari Wulandari</a> <span>Packing Line Lead</span></li>
+              <li><a href="#slamet">Slamet</a> <span>Security Officer</span></li>
+              <li><a href="#suharti">Suharti</a> <span>Packing Operator</span></li>
+            </ul>
+            <details class="more"><summary>and 1 more</summary>
+              <ul>
+              <li><a href="#yohanes-tan">Yohanes Tan</a> <span>Driver</span></li>
+              </ul>
+            </details>
+          </li>
+        </ol>
+        <dl class="facts panel-section">
+          <dt>Employee number</dt><dd>SC-0014</dd>
+          <dt>Status</dt><dd>Active</dd>
+          <dt>Hired</dt><dd>6 June 2016</dd>
+          <dt>Current job from</dt><dd>1 July 2019</dd>
+        </dl>
+        <p class="panel-section"><a class="button button-primary" role="link" aria-disabled="true">Open full record</a></p>
+      </div>
+    </aside>
+    <template id="no-rows-panel">
+      <h2>Other ways to find an employee</h2>
+      <section class="mt-4 mb-4">
+        <h3 class="mb-2">Choose a department</h3>
+        <ul class="link-list">
+          <li><a class="link" href="employees.html?department=Finance">Finance</a></li>
+          <li><a class="link" href="employees.html?department=HR+and+General+Affairs">HR and General Affairs</a></li>
+          <li><a class="link" href="employees.html?department=Operations">Operations</a></li>
+          <li><a class="link" href="employees.html?department=Transport">Transport</a></li>
+          <li><a class="link" href="employees.html?department=Warehouse">Warehouse</a></li>
+        </ul>
+      </section>
+      <section class="panel-section">
+        <h3>Look for a former employee</h3>
+        <p>The list shows active employees unless you change Status.</p>
+        <p class="mt-2"><a class="link" href="employees.html?status=Terminated" data-status-link>Show terminated employees</a></p>
+      </section>
+    </template>
+    <script type="application/json" id="page-data">
+[
+{"id":"agung-nugroho","name":"Agung Nugroho","number":"SC-0098","position":"Warehouse Operator","department":"Warehouse","manager":"budi-santoso","hired":"4 September 2023","since":"4 September 2023"},
+{"id":"agus-prasetyo","name":"Agus Prasetyo","number":"SC-0001","position":"Operations Director","department":"Operations","manager":null,"hired":"2 March 2015","since":"2 March 2015"},
+{"id":"budi-santoso","name":"Budi Santoso","number":"SC-0014","position":"Warehouse Supervisor","department":"Warehouse","manager":"agus-prasetyo","hired":"6 June 2016","since":"1 July 2019"},
+{"id":"dedi-kurniawan","name":"Dedi Kurniawan","number":"SC-0052","position":"Driver","department":"Warehouse","manager":"budi-santoso","hired":"3 February 2020","since":"3 February 2020"},
+{"id":"dewi-anggraini","name":"Dewi Anggraini","number":"SC-0061","position":"Dispatcher","department":"Transport","manager":"wayan-sudarma","hired":"5 October 2020","since":"5 October 2020"},
+{"id":"eko-saputra","name":"Eko Saputra","number":"SC-0073","position":"Driver","department":"Transport","manager":"wayan-sudarma","hired":"1 November 2021","since":"1 November 2021"},
+{"id":"fitri-handayani","name":"Fitri Handayani","number":"SC-0038","position":"Accountant","department":"Finance","manager":"rina-maharani","hired":"9 July 2018","since":"9 July 2018"},
+{"id":"gede-arimbawa","name":"Gede Arimbawa","number":"SC-0079","position":"Driver","department":"Transport","manager":"wayan-sudarma","hired":"4 April 2022","since":"4 April 2022"},
+{"id":"gilang-permana","name":"Gilang Permana","number":"SC-0126","position":"Accounts Clerk","department":"Finance","manager":"fitri-handayani","hired":"1 March 2027","since":"1 March 2027"},
+{"id":"hendra-gunawan","name":"Hendra Gunawan","number":"SC-0003","position":"HR and General Affairs Manager","department":"HR and General Affairs","manager":"agus-prasetyo","hired":"1 June 2015","since":"1 June 2015"},
+{"id":"iwan-setiawan","name":"Iwan Setiawan","number":"SC-0044","position":"Vehicle Mechanic","department":"Transport","manager":"wayan-sudarma","hired":"4 March 2019","since":"4 March 2019"},
+{"id":"joko","name":"Joko","number":"SC-0085","position":"Driver","department":"Transport","manager":"wayan-sudarma","hired":"3 October 2022","since":"3 October 2022"},
+{"id":"komang-sriasih","name":"Komang Sriasih","number":"SC-0092","position":"Dispatcher","department":"Transport","manager":"wayan-sudarma","hired":"6 February 2023","since":"6 February 2023"},
+{"id":"lestari-wibowo","name":"Lestari Wibowo","number":"SC-0058","position":"Packing Operator","department":"Warehouse","manager":"budi-santoso","hired":"13 July 2020","since":"13 July 2020"},
+{"id":"maya-kusuma","name":"Maya Kusuma","number":"SC-0067","position":"HR Officer","department":"HR and General Affairs","manager":"hendra-gunawan","hired":"7 June 2021","since":"7 June 2021"},
+{"id":"mulyono","name":"Mulyono","number":"SC-0096","position":"Driver","department":"Transport","manager":"wayan-sudarma","hired":"3 July 2023","since":"3 July 2023"},
+{"id":"novi-astuti","name":"Novi Astuti","number":"SC-0109","position":"Payroll Clerk","department":"Finance","manager":"putri-ayu-kencana-ningsih","hired":"3 June 2025","since":"3 June 2025"},
+{"id":"nur-aini","name":"Nur Aini","number":"SC-0029","position":"Packing Operator","department":"Warehouse","manager":"budi-santoso","hired":"6 May 2019","since":"6 May 2019","status":"Terminated","ended":"30 June 2027"},
+{"id":"nurhayati","name":"Nurhayati","number":"SC-0103","position":"Transport Clerk","department":"Transport","manager":"wayan-sudarma","hired":"5 August 2024","since":"5 August 2024"},
+{"id":"putri-ayu-kencana-ningsih","name":"Putri Ayu Kencana Ningsih","number":"SC-0027","position":"Payroll Officer","department":"Finance","manager":"rina-maharani","hired":"4 September 2017","since":"4 September 2017"},
+{"id":"rina-maharani","name":"Rina Maharani","number":"SC-0006","position":"Finance Manager","department":"Finance","manager":"agus-prasetyo","hired":"4 January 2016","since":"4 January 2016"},
+{"id":"samsul","name":"Samsul","number":"SC-0112","position":"Driver","department":"Transport","manager":"wayan-sudarma","hired":"1 September 2025","since":"1 September 2025"},
+{"id":"sari-wulandari","name":"Sari Wulandari","number":"SC-0088","position":"Packing Line Lead","department":"Warehouse","manager":"budi-santoso","hired":"1 August 2022","since":"1 August 2022"},
+{"id":"slamet","name":"Slamet","number":"SC-0031","position":"Security Officer","department":"Warehouse","manager":"budi-santoso","hired":"5 February 2018","since":"5 February 2018"},
+{"id":"suharti","name":"Suharti","number":"SC-0117","position":"Packing Operator","department":"Warehouse","manager":"budi-santoso","hired":"4 January 2027","since":"4 January 2027","next":"Packing Line Lead, from 2 August 2027","record":"employee.html"},
+{"id":"tini","name":"Tini","number":"SC-0105","position":"Cleaner","department":"HR and General Affairs","manager":"hendra-gunawan","hired":"2 December 2024","since":"2 December 2024"},
+{"id":"tono-wijaya","name":"Tono Wijaya","number":"SC-0131","position":"Driver","department":"Transport","manager":"wayan-sudarma","hired":"5 April 2027","since":"5 April 2027"},
+{"id":"wayan-sudarma","name":"Wayan Sudarma","number":"SC-0019","position":"Transport Supervisor","department":"Transport","manager":"agus-prasetyo","hired":"3 October 2016","since":"3 October 2016"},
+{"id":"yohanes-tan","name":"Yohanes Tan","number":"SC-0045","position":"Driver","department":"Warehouse","manager":"budi-santoso","hired":"1 April 2019","since":"1 April 2019"}
+]
+    </script>
+  </body>
+</html>

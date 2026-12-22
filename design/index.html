@@ -1,0 +1,731 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>open-hris screens for review</title>
+    <link rel="stylesheet" href="assets/design.css">
+    <script src="assets/design.js"></script>
+  </head>
+  <body class="app">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="rail">
+      <div class="rail-company">
+        <strong>open-hris</strong>
+        <span class="text-board-text">Screens for review</span>
+      </div>
+      <button class="rail-toggle" type="button" aria-expanded="false" aria-controls="rail-menu"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg> Menu</button>
+      <div class="rail-menu" id="rail-menu">
+        <nav aria-label="On this page">
+          <a class="rail-link" href="#screens">Screens</a>
+          <a class="rail-link" href="#components">Components</a>
+          <a class="rail-link" href="#missing">Not designed yet</a>
+          <a class="rail-link" href="#provisional">Provisional choices</a>
+        </nav>
+      </div>
+    </header>
+    <main class="main max-w-6xl" id="content">
+      <h1>open-hris screens for review</h1>
+      <p class="lead mt-2">33 pages for the v1 tasks. All people, companies and numbers are fake. Today is Thursday 29 July 2027 on every page. These are static pages: nothing you enter is saved.</p>
+      <p class="mt-2">HR admin pages are made for a laptop first. Pages for employees and managers are made for a phone first. All pages work at both sizes. A control that has no page yet is on the <a class="link" href="#missing">Not designed yet</a> list, and does nothing.</p>
+      <section class="section" id="screens">
+        <h2>Screens</h2>
+        <section class="mt-5">
+          <div class="page-head">
+            <h3>Login, invitations and memberships</h3>
+            <p><a class="link" href="https://github.com/TjandraD/open-hris/issues/2">Issue 2</a> <a class="link ml-3" href="https://github.com/TjandraD/open-hris/wiki/Roles-and-Permissions">Specification</a></p>
+          </div>
+          <div class="table-area">
+            <table class="table table-index">
+              <caption class="sr-only">Screens for issue 2</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Screen</th>
+                  <th scope="col">State</th>
+                  <th scope="col" class="drop">Main user and device</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a class="link" href="sign-in.html">Sign in</a> <small class="fold">Everyone</small></th>
+                  <td>Default</td>
+                  <td class="drop">Everyone</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="sign-in-error.html">Sign in</a> <small class="fold">Everyone</small></th>
+                  <td>Wrong email or password</td>
+                  <td class="drop">Everyone</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="choose-company.html">Choose a company</a> <small class="fold">Everyone with several memberships</small></th>
+                  <td>Two memberships</td>
+                  <td class="drop">Everyone with several memberships</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="invitations.html">Invitations</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>Waiting, accepted and expired</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="invitations.html?email=budi.santoso@contoh.example#invite">Invitations</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>The person already has a membership</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="accept-invitation.html">Accept an invitation</a> <small class="fold">Invited person, phone</small></th>
+                  <td>Choose a password</td>
+                  <td class="drop">Invited person, phone</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="accept-invitation-expired.html">Accept an invitation</a> <small class="fold">Invited person, phone</small></th>
+                  <td>Expired</td>
+                  <td class="drop">Invited person, phone</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="accept-invitation-existing.html">Accept an invitation</a> <small class="fold">Invited person, phone</small></th>
+                  <td>The person already has a login</td>
+                  <td class="drop">Invited person, phone</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section class="mt-5">
+          <div class="page-head">
+            <h3>Departments and positions</h3>
+            <p><a class="link" href="https://github.com/TjandraD/open-hris/issues/4">Issue 4</a> <a class="link ml-3" href="https://github.com/TjandraD/open-hris/wiki/Organisation-Structure">Specification</a></p>
+          </div>
+          <div class="table-area">
+            <table class="table table-index">
+              <caption class="sr-only">Screens for issue 4</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Screen</th>
+                  <th scope="col">State</th>
+                  <th scope="col" class="drop">Main user and device</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a class="link" href="departments.html">Departments</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>Finance selected</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="departments.html?name=Finance#add">Departments</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>A name that exists already</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="positions.html">Positions</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>Operations Director selected</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section class="mt-5">
+          <div class="page-head">
+            <h3>Employee records and job history</h3>
+            <p><a class="link" href="https://github.com/TjandraD/open-hris/issues/5">Issue 5</a> <a class="link ml-3" href="https://github.com/TjandraD/open-hris/wiki/Employee-Records">Specification</a></p>
+          </div>
+          <div class="table-area">
+            <table class="table table-index">
+              <caption class="sr-only">Screens for issue 5</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Screen</th>
+                  <th scope="col">State</th>
+                  <th scope="col" class="drop">Main user and device</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a class="link" href="employees.html">Employees</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>Budi Santoso selected</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="employees-no-results.html">Employees</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>Search finds nobody</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="employee.html">Employee record</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>A job change is planned</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="add-employee.html">Add employee</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>Filled in, with the reporting line</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="add-employee-errors.html">Add employee</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>Number already used, department missing</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="edit-employee.html">Edit employee</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>Suharti</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="change-job.html">Change job</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>From a future date</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="terminate-employee.html">Terminate</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>With work still open</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="employees.html?status=Terminated">Employees</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>One former employee</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="my-record.html">My record</a> <small class="fold">Employee, phone</small></th>
+                  <td>Default</td>
+                  <td class="drop">Employee, phone</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section class="mt-5">
+          <div class="page-head">
+            <h3>Employee import</h3>
+            <p><a class="link" href="https://github.com/TjandraD/open-hris/issues/6">Issue 6</a> <a class="link ml-3" href="https://github.com/TjandraD/open-hris/wiki/Employee-Import">Specification</a></p>
+          </div>
+          <div class="table-area">
+            <table class="table table-index">
+              <caption class="sr-only">Screens for issue 6</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Screen</th>
+                  <th scope="col">State</th>
+                  <th scope="col" class="drop">Main user and device</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a class="link" href="import-errors.html">Import</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>3 rows have errors</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="import-ready.html">Import</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>All 52 rows passed</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="import-start.html">Import</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>Template and upload</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="import-start.html?file=ready">Import</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>A checked file waits for you</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="import-checking.html">Import</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>Checking the file</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="import-done.html">Import</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>52 employees created</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section class="mt-5">
+          <div class="page-head">
+            <h3>Public holidays and working week</h3>
+            <p><a class="link" href="https://github.com/TjandraD/open-hris/issues/7">Issue 7</a> <a class="link ml-3" href="https://github.com/TjandraD/open-hris/wiki/Public-Holidays">Specification</a></p>
+          </div>
+          <div class="table-area">
+            <table class="table table-index">
+              <caption class="sr-only">Screens for issue 7</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Screen</th>
+                  <th scope="col">State</th>
+                  <th scope="col" class="drop">Main user and device</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a class="link" href="public-holidays.html">Public holidays</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>2027, with the working week</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="public-holidays-empty.html">Public holidays</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>2028, no holidays yet</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <section class="mt-5">
+          <div class="page-head">
+            <h3>Leave</h3>
+            <p><a class="link" href="https://github.com/TjandraD/open-hris/issues/8">Issue 8</a> <a class="link ml-3" href="https://github.com/TjandraD/open-hris/wiki/Leave">Specification</a></p>
+          </div>
+          <div class="table-area">
+            <table class="table table-index">
+              <caption class="sr-only">Screens for issue 8</caption>
+              <thead>
+                <tr>
+                  <th scope="col">Screen</th>
+                  <th scope="col">State</th>
+                  <th scope="col" class="drop">Main user and device</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <th scope="row"><a class="link" href="leave-requests.html">Leave requests</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>Agus Prasetyo selected, HR admin decides</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="my-leave.html">My leave</a> <small class="fold">Employee, phone</small></th>
+                  <td>One request is waiting</td>
+                  <td class="drop">Employee, phone</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="request-leave.html">Request leave</a> <small class="fold">Employee, phone</small></th>
+                  <td>3 days, allowed</td>
+                  <td class="drop">Employee, phone</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="request-leave-refused.html">Request leave</a> <small class="fold">Employee, phone</small></th>
+                  <td>8 days, refused</td>
+                  <td class="drop">Employee, phone</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="team-leave.html">Team leave</a> <small class="fold">Manager, phone</small></th>
+                  <td>Two requests to decide</td>
+                  <td class="drop">Manager, phone</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="leave-types.html">Leave types</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>Three types</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="employee-leave.html">An employee’s leave</a> <small class="fold">HR admin, desktop</small></th>
+                  <td>With an adjustment</td>
+                  <td class="drop">HR admin, desktop</td>
+                </tr>
+                <tr>
+                  <th scope="row"><a class="link" href="my-leave-empty.html">My leave</a> <small class="fold">Employee, phone</small></th>
+                  <td>First visit, no requests</td>
+                  <td class="drop">Employee, phone</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+        <h3 class="mt-7 mb-2">Three paths to try</h3>
+        <ul class="prose-list">
+          <li><strong>Follow the reporting line.</strong> In <a class="link" href="employees.html">Employees</a>, choose a row, then choose a name in the line. Suharti has a full record.</li>
+          <li><strong>Decide as an HR admin.</strong> In <a class="link" href="leave-requests.html">Leave requests</a>, approve the request of Agus Prasetyo. The other rows name the manager who decides.</li>
+          <li><strong>Request leave as an employee.</strong> Start in <a class="link" href="my-leave.html">My leave</a> and change the dates. The count, the sum and the button follow.</li>
+        </ul>
+      </section>
+      <section class="section" id="components">
+        <h2>Components</h2>
+        <div class="specimens mt-5">
+          <section class="specimen">
+            <h3>Reporting line</h3>
+            <p>It reads from the top. Solid green decides. Pale green is the person in view. A dashed plate is an empty place. Every line ends at a named person.</p>
+            <div class="specimen-grid">
+              <div class="specimen-panel">
+                <h4 class="font-semibold">Many reports, in a list</h4>
+                <ol class="line line-list" aria-label="Reporting line, from the top">
+                  <li class="plate plate-decides"><b>Agus Prasetyo</b> <span>Operations Director. Decides leave requests.</span></li>
+                  <li class="plate plate-person" aria-current="true"><b>Wayan Sudarma</b> <span>Transport Supervisor</span></li>
+                  <li class="reports" aria-label="Direct reports">
+                    <ul>
+                      <li><b>Dewi Anggraini</b> <span>Dispatcher</span></li>
+                      <li><b>Eko Saputra</b> <span>Driver</span></li>
+                      <li><b>Gede Arimbawa</b> <span>Driver</span></li>
+                      <li><b>Iwan Setiawan</b> <span>Vehicle Mechanic</span></li>
+                      <li><b>Joko</b> <span>Driver</span></li>
+                      <li><b>Komang Sriasih</b> <span>Dispatcher</span></li>
+                    </ul>
+                    <details class="more"><summary>and 4 more</summary>
+                      <ul>
+                        <li><b>Mulyono</b> <span>Driver</span></li>
+                        <li><b>Nurhayati</b> <span>Transport Clerk</span></li>
+                        <li><b>Samsul</b> <span>Driver</span></li>
+                        <li><b>Tono Wijaya</b> <span>Driver</span></li>
+                      </ul>
+                    </details>
+                  </li>
+                </ol>
+              </div>
+              <div class="specimen-panel">
+                <h4 class="font-semibold">Many reports, spread</h4>
+                <ol class="line line-spread" aria-label="Reporting line, from the top">
+                  <li class="plate plate-decides"><b>Agus Prasetyo decides</b> <span>Operations Director, the manager</span></li>
+                  <li class="plate plate-person" aria-current="true"><b>Wayan Sudarma</b> <span>Transport Supervisor</span></li>
+                  <li class="reports" aria-label="Direct reports">
+                    <ul>
+                      <li><b>Dewi Anggraini</b></li>
+                      <li><b>Eko Saputra</b></li>
+                      <li><b>Gede Arimbawa</b></li>
+                      <li><b>Iwan Setiawan</b></li>
+                    </ul>
+                    <details class="more"><summary>and 6 more</summary>
+                      <ul>
+                        <li><b>Joko</b></li>
+                        <li><b>Komang Sriasih</b></li>
+                        <li><b>Mulyono</b></li>
+                        <li><b>Nurhayati</b></li>
+                        <li><b>Samsul</b></li>
+                        <li><b>Tono Wijaya</b></li>
+                      </ul>
+                    </details>
+                  </li>
+                </ol>
+              </div>
+              <div class="specimen-panel">
+                <h4 class="font-semibold">No manager</h4>
+                <ol class="line line-list" aria-label="Reporting line, from the top">
+                  <li class="plate plate-empty"><b>No manager</b> <span>An HR admin decides leave requests.</span></li>
+                  <li class="plate plate-person" aria-current="true"><b>Agus Prasetyo</b> <span>Operations Director</span></li>
+                  <li class="reports" aria-label="Direct reports">
+                    <ul>
+                      <li><b>Budi Santoso</b> <span>Warehouse Supervisor</span></li>
+                      <li><b>Hendra Gunawan</b> <span>HR and General Affairs Manager</span></li>
+                      <li><b>Rina Maharani</b> <span>Finance Manager</span></li>
+                      <li><b>Wayan Sudarma</b> <span>Transport Supervisor</span></li>
+                    </ul>
+                  </li>
+                </ol>
+              </div>
+              <div class="specimen-panel">
+                <h4 class="font-semibold">One report, long name</h4>
+                <ol class="line line-list" aria-label="Reporting line, from the top">
+                  <li class="plate"><b>Agus Prasetyo</b> <span>Operations Director</span></li>
+                  <li class="plate plate-decides"><b>Rina Maharani</b> <span>Finance Manager. Decides leave requests.</span></li>
+                  <li class="plate plate-person" aria-current="true"><b>Putri Ayu Kencana Ningsih</b> <span>Payroll Officer</span></li>
+                  <li class="reports" aria-label="Direct reports">
+                    <ul>
+                      <li><b>Novi Astuti</b> <span>Payroll Clerk</span></li>
+                    </ul>
+                  </li>
+                </ol>
+              </div>
+              <div class="specimen-panel">
+                <h4 class="font-semibold">One report, spread</h4>
+                <ol class="line line-spread" aria-label="Reporting line, from the top">
+                  <li class="plate plate-decides"><b>Rina Maharani decides</b> <span>Finance Manager, the manager</span></li>
+                  <li class="plate plate-person" aria-current="true"><b>Putri Ayu Kencana Ningsih</b> <span>Payroll Officer</span></li>
+                  <li class="reports" aria-label="Direct reports">
+                    <ul>
+                      <li><b>Novi Astuti</b></li>
+                    </ul>
+                  </li>
+                </ol>
+              </div>
+              <div class="specimen-panel">
+                <h4 class="font-semibold">No direct reports</h4>
+                <ol class="line line-spread" aria-label="Reporting line, from the top">
+                  <li class="plate plate-decides"><b>Budi Santoso decides</b> <span>Warehouse Supervisor, the manager</span></li>
+                  <li class="plate plate-person" aria-current="true"><b>Suharti</b> <span>Packing Operator</span></li>
+                  <li class="reports" aria-label="Direct reports">
+                    <p class="reports-none">No direct reports</p>
+                  </li>
+                </ol>
+              </div>
+            </div>
+          </section>
+          <section class="specimen">
+            <h3>Buttons</h3>
+            <p>One primary button per task. The label names the effect. While the server works, the button is disabled and its label says so.</p>
+            <div class="specimen-row">
+              <figure>
+                <button class="button button-primary" type="button">Approve 4 days</button>
+                <figcaption>Default</figcaption>
+              </figure>
+              <figure>
+                <button class="button button-primary is-hover" type="button">Approve 4 days</button>
+                <figcaption>Hover</figcaption>
+              </figure>
+              <figure>
+                <button class="button button-primary is-focus" type="button">Approve 4 days</button>
+                <figcaption>Focus</figcaption>
+              </figure>
+              <figure>
+                <button class="button button-primary is-active" type="button">Approve 4 days</button>
+                <figcaption>Active</figcaption>
+              </figure>
+              <figure>
+                <button class="button button-primary" type="button" disabled>Approve 4 days</button>
+                <figcaption>Disabled</figcaption>
+              </figure>
+              <figure>
+                <button class="button button-primary" type="button" disabled>Approving 4 days</button>
+                <figcaption>Working</figcaption>
+              </figure>
+            </div>
+            <div class="specimen-row mt-4">
+              <figure>
+                <button class="button " type="button">Reject</button>
+                <figcaption>Default</figcaption>
+              </figure>
+              <figure>
+                <button class="button is-hover" type="button">Reject</button>
+                <figcaption>Hover</figcaption>
+              </figure>
+              <figure>
+                <button class="button is-focus" type="button">Reject</button>
+                <figcaption>Focus</figcaption>
+              </figure>
+              <figure>
+                <button class="button is-active" type="button">Reject</button>
+                <figcaption>Active</figcaption>
+              </figure>
+              <figure>
+                <button class="button " type="button" disabled>Reject</button>
+                <figcaption>Disabled</figcaption>
+              </figure>
+            </div>
+          </section>
+          <section class="specimen">
+            <h3>Fields</h3>
+            <p>The label stays above the field. An error says what is wrong and what to do.</p>
+            <div class="specimen-grid">
+              <div class="field">
+                <label for="f0">End date (default)</label>
+                <input class="input" id="f0" type="date" value="2027-09-01">
+              </div>
+              <div class="field">
+                <label for="f1">End date (hover)</label>
+                <input class="input is-hover" id="f1" type="date" value="2027-09-01">
+              </div>
+              <div class="field">
+                <label for="f2">End date (focus)</label>
+                <input class="input is-focus" id="f2" type="date" value="2027-09-01">
+              </div>
+              <div class="field">
+                <label for="f3">End date (error)</label>
+                <input class="input" id="f3" type="date" value="2027-09-29" aria-invalid="true" aria-describedby="f3-error">
+                <p class="field-error" id="f3-error"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v4.75m0 2.75v.01"/></svg> This is 8 days. You can request up to 6 days. Choose an earlier end date.</p>
+              </div>
+              <div class="field">
+                <label for="f4">End date (disabled)</label>
+                <input class="input" id="f4" type="date" value="2027-09-01" disabled>
+              </div>
+              <div class="field">
+                <label for="f5">Leave type</label>
+                <span class="select">
+                  <select class="input" id="f5">
+                    <option>Annual leave</option>
+                  </select>
+                  <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="m5 7.5 5 5 5-5"/></svg>
+                </span>
+              </div>
+              <div class="field">
+                <label for="f6">CSV file</label>
+                <input class="input input-file" id="f6" type="file">
+                <p class="field-hint">open-hris checks every row before it saves anything.</p>
+              </div>
+              <div>
+                <label class="filter filter-search w-fit">
+                  <span>Name</span>
+                  <input type="search" value="Bu">
+                  <button class="button" type="button">Search</button>
+                </label>
+                <p class="field-hint mt-1">A filter carries its label inside its border.</p>
+              </div>
+            </div>
+          </section>
+          <section class="specimen">
+            <h3>Statuses</h3>
+            <p>Each status has its own shape and its own words. Gold means waiting and appears nowhere else.</p>
+            <div class="specimen-row">
+              <span class="status status-waiting">Waiting for Budi Santoso</span>
+              <span class="status status-approved">Approved</span>
+              <span class="status status-rejected">Rejected</span>
+              <span class="status status-cancelled">Cancelled</span>
+            </div>
+          </section>
+          <section class="specimen">
+            <h3>Messages</h3>
+            <p>A message gives the result first, then the next step.</p>
+            <div class="specimen-grid">
+              <div class="notice">
+                <p><strong>All 52 rows passed. Nothing is saved yet.</strong></p>
+                <p>Check the rows below, then create the employees.</p>
+              </div>
+              <div class="notice notice-error">
+                <svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v4.75m0 2.75v.01"/></svg>
+                <div>
+                  <p><strong>Your request was not sent</strong></p>
+                  <p>It asks for 8 days, and you can request up to 6.</p>
+                </div>
+              </div>
+            </div>
+          </section>
+          <section class="specimen">
+            <h3>Date strip</h3>
+            <p>It numbers each day that counts. A dashed day is a weekend or a public holiday.</p>
+            <div class="specimen-grid">
+              <ol class="strip" aria-label="Days in this request">
+                <li class="day day-counted">Mon <b>16</b> Day 1</li>
+                <li class="day">Tue <b>17</b> Holiday</li>
+                <li class="day day-counted">Wed <b>18</b> Day 2</li>
+                <li class="day day-counted">Thu <b>19</b> Day 3</li>
+                <li class="day day-counted">Fri <b>20</b> Day 4</li>
+              </ol>
+              <ol class="strip strip-weeks" aria-label="Days in this request">
+                <li class="day day-counted">Mon <b>20</b> Day 1</li>
+                <li class="day day-counted">Tue <b>21</b> Day 2</li>
+                <li class="day day-counted">Wed <b>22</b> Day 3</li>
+                <li class="day day-counted">Thu <b>23</b> Day 4</li>
+                <li class="day day-counted">Fri <b>24</b> Day 5</li>
+                <li class="day">Sat <b>25</b> Off</li>
+                <li class="day">Sun <b>26</b> Off</li>
+                <li class="day day-counted">Mon <b>27</b> Day 6</li>
+                <li class="day day-counted">Tue <b>28</b> Day 7</li>
+                <li class="day day-counted">Wed <b>29</b> Day 8</li>
+              </ol>
+            </div>
+          </section>
+          <section class="specimen">
+            <h3>Ledger</h3>
+            <p>Every balance shows its sum. Plus and minus signs are always written.</p>
+            <div class="max-w-sm">
+              <table class="ledger">
+                <caption>Annual leave 2027</caption>
+                <tbody>
+                  <tr><th scope="row">Granted for 2027</th><td class="number">+12</td></tr>
+                  <tr><th scope="row">Leave taken 12 – 14 April</th><td class="number">−3</td></tr>
+                  <tr><th scope="row">This request</th><td class="number">−4</td></tr>
+                </tbody>
+                <tfoot>
+                  <tr class="total"><th scope="row">Balance if you approve</th><td class="number">5</td></tr>
+                </tfoot>
+              </table>
+            </div>
+          </section>
+          <section class="specimen">
+            <h3>Table row</h3>
+            <p>The whole row can be chosen. On the keyboard, Tab reaches the name, the arrow keys move between names, and Enter chooses. In a narrow table the columns fold under the name.</p>
+            <div class="specimen-grid">
+              <figure class="table-area">
+                <table class="table table-select">
+                  <caption class="sr-only">Row, default</caption>
+                  <tbody>
+                    <tr>
+                      <th scope="row"><span class="row-link">Agus Prasetyo</span> <small>Operations Director</small></th>
+                      <td><span class="status status-waiting">Waiting for HR</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+                <figcaption class="soft small mt-1.5">Default</figcaption>
+              </figure>
+              <figure class="table-area">
+                <table class="table table-select">
+                  <caption class="sr-only">Row, hover</caption>
+                  <tbody>
+                    <tr class="is-hover">
+                      <th scope="row"><span class="row-link">Agus Prasetyo</span> <small>Operations Director</small></th>
+                      <td><span class="status status-waiting">Waiting for HR</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+                <figcaption class="soft small mt-1.5">Hover</figcaption>
+              </figure>
+              <figure class="table-area">
+                <table class="table table-select">
+                  <caption class="sr-only">Row, selected</caption>
+                  <tbody>
+                    <tr class="is-selected">
+                      <th scope="row"><span class="row-link">Agus Prasetyo</span> <small>Operations Director</small></th>
+                      <td><span class="status status-waiting">Waiting for HR</span></td>
+                    </tr>
+                  </tbody>
+                </table>
+                <figcaption class="soft small mt-1.5">Selected</figcaption>
+              </figure>
+            </div>
+          </section>
+          <section class="specimen">
+            <h3>Panel</h3>
+            <p>It holds the reporting line, the facts, the sum and the decision, always in that order. Below 1024px it takes the place of the list.</p>
+            <div class="specimen-panel max-w-md">
+              <h4 class="text-2xl font-semibold">Rina Maharani</h4>
+              <p class="soft">Annual leave, requested 15 July</p>
+              <ol class="line line-spread" aria-label="Reporting line, from the top">
+                <li class="plate plate-decides"><b>Agus Prasetyo decided</b> <span>Operations Director, the manager</span></li>
+                <li class="plate plate-person" aria-current="true"><b>Rina Maharani</b> <span>Finance Manager</span></li>
+                <li class="reports" aria-label="Direct reports">
+                  <ul>
+                    <li><b>Fitri Handayani</b></li>
+                    <li><b>Putri Ayu Kencana Ningsih</b></li>
+                  </ul>
+                </li>
+              </ol>
+              <dl class="facts panel-section">
+                <dt>Reason</dt><dd>School enrolment</dd>
+              </dl>
+              <div class="panel-section">
+                <p><span class="status status-approved">Approved by Agus Prasetyo on 16 July</span></p>
+              </div>
+            </div>
+          </section>
+        </div>
+      </section>
+      <section class="section" id="missing">
+        <h2>Not designed yet</h2>
+        <p>Issues 1 and 3 have no screens. These parts of the other issues have none yet.</p>
+        <ul class="prose-list mt-4">
+          <li>The second page of the employee list (“Next page”).</li>
+          <li>Full records of people other than Suharti.</li>
+          <li>All 52 rows of an import preview, and an import that has expired.</li>
+          <li>Cancel a leave request.</li>
+          <li>My leave and My record for an HR admin or a manager, and My record for Gilang Permana.</li>
+          <li>The second company, CV Maju Fiktif.</li>
+        </ul>
+      </section>
+      <section class="section mb-10" id="provisional">
+        <h2>Provisional choices</h2>
+        <p class="mb-4">The specification leaves these points open. The screens show one answer so that you can react to it. Three are agreed.</p>
+        <ul class="prose-list">
+          <li><strong>Status names.</strong> An employee is Active or Terminated. There is no name yet for a person whose hire date is in the future. <span class="status status-approved">Agreed</span> <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Employee-Records">Employee Records</a></li>
+          <li><strong>Reason for leave.</strong> The HR admin sees it. A manager does not. <span class="status status-approved">Agreed</span> <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Leave">Leave</a></li>
+          <li><strong>Row numbers in an import.</strong> The import counts rows as a spreadsheet shows them. Row 1 holds the column names, so the first employee is row 2. The importer must follow this rule. <span class="status status-approved">Agreed</span> <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Employee-Import">Employee Import</a></li>
+          <li><strong>Yearly grant.</strong> The ledger posts 12 days on the hire date. What posts it is not decided. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Leave">Leave</a></li>
+          <li><strong>HR admin with no manager.</strong> Nobody approves their own leave, so a company with one HR admin has no answer yet. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Roles-and-Permissions">Roles and Permissions</a></li>
+          <li><strong>Invitations.</strong> A link works for 7 days. A password needs at least 12 characters. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Roles-and-Permissions">Roles and Permissions</a></li>
+          <li><strong>A second company.</strong> A person with a login signs in with the same password to join. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Roles-and-Permissions">Roles and Permissions</a></li>
+          <li><strong>Departments and positions.</strong> No delete. What happens to a job that uses one is not decided. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Organisation-Structure">Organisation Structure</a></li>
+          <li><strong>Payroll Clerk and Transport Clerk.</strong> The position list holds both, because two sample people have them. Accounts Clerk is 6 and Warehouse Operator is 44, so Finance stays 14 and the total 248. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Organisation-Structure">Organisation Structure</a></li>
+          <li><strong>First job date.</strong> Add employee has no separate date for the first job. It starts on the hire date. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Employee-Records">Employee Records</a></li>
+          <li><strong>Own details.</strong> Staff cannot correct their own record. They ask an HR admin. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Employee-Records">Employee Records</a></li>
+          <li><strong>Termination.</strong> The page lists the planned job change and the waiting leave. What the system does with them, and when access ends, are not decided. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Employee-Records">Employee Records</a></li>
+          <li><strong>Import date format.</strong> Dates are written 2027-08-30. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Employee-Import">Employee Import</a></li>
+          <li><strong>Cancel an import with errors.</strong> The page offers it. The specification allows it only for an import that is ready. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Employee-Import">Employee Import</a></li>
+          <li><strong>Working week.</strong> An HR admin changes it. The permission table does not say who may. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Public-Holidays">Public Holidays</a></li>
+          <li><strong>A changed yearly number.</strong> What happens to grants already posted is not decided yet. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Leave">Leave</a></li>
+          <li><strong>Required fields.</strong> Which fields and import columns are required is not decided. The forms mark the others “(optional)”. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Employee-Records">Employee Records</a> <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Employee-Import">Employee Import</a></li>
+          <li><strong>Waiting requests.</strong> Whether they are recounted after a change to the holidays or the working week is not decided. <a class="link" href="https://github.com/TjandraD/open-hris/wiki/Public-Holidays">Public Holidays</a></li>
+          <li><strong>Sample rows.</strong> The employee table shows 28 chosen people from across the alphabet, and one former employee. A real first page of 248 employees would stay near the letter A.</li>
+        </ul>
+      </section>
+    </main>
+  </body>
+</html>

@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Positions · PT Sinar Contoh</title>
+    <link rel="stylesheet" href="assets/design.css">
+    <script src="assets/design.js"></script>
+  </head>
+  <body class="app app-list">
+    <a class="skip-link" href="#content">Skip to content</a>
+    <header class="rail">
+      <div class="rail-company">
+        <strong>PT Sinar Contoh</strong>
+        <a class="rail-text-link" href="choose-company.html">Switch company</a>
+      </div>
+      <button class="rail-toggle" type="button" aria-expanded="false" aria-controls="rail-menu"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M3 5.5h14M3 10h14M3 14.5h14"/></svg> Menu</button>
+      <div class="rail-menu" id="rail-menu">
+        <nav aria-label="Main">
+          <a class="rail-link" href="employees.html">Employees</a>
+          <a class="rail-link" href="leave-requests.html">Leave <span class="rail-count"><span data-waiting>6</span> <span class="sr-only">waiting</span></span></a>
+          <a class="rail-link" href="leave-types.html">Leave types</a>
+          <a class="rail-link" href="departments.html">Departments</a>
+          <a class="rail-link" href="positions.html" aria-current="page">Positions</a>
+          <a class="rail-link" href="public-holidays.html">Public holidays</a>
+          <a class="rail-link" href="import-start.html">Import</a>
+          <a class="rail-link" href="invitations.html">Invitations</a>
+        </nav>
+        <div class="rail-user">
+          <a class="rail-link" role="link" aria-disabled="true">My leave</a>
+          <strong>Maya Kusuma</strong>
+          <span>HR admin</span>
+          <a class="rail-text-link" href="sign-in.html">Sign out</a>
+        </div>
+      </div>
+    </header>
+    <main class="main" id="content">
+<div class="page-head">
+<h1>Positions</h1>
+<div class="actions">
+<a class="button lg:hidden" href="#add">Add position</a>
+</div>
+</div>
+<p class="soft mt-1" data-summary>19 positions, 248 active employees.</p><div class="table-area mt-3">
+<table class="table table-select table-sticky table-roomy">
+<caption class="sr-only">Positions. Choose one to rename it.</caption>
+<thead><tr><th scope="col">Position</th><th scope="col" class="number">Active employees</th></tr></thead>
+<tbody>
+<tr><th scope="row"><a class="row-link" href="#operations-director" aria-current="true">Operations Director</a></th><td class="number">1</td></tr>
+<tr><th scope="row"><a class="row-link" href="#hr-and-general-affairs-manager">HR and General Affairs Manager</a></th><td class="number">1</td></tr>
+<tr><th scope="row"><a class="row-link" href="#finance-manager">Finance Manager</a></th><td class="number">1</td></tr>
+<tr><th scope="row"><a class="row-link" href="#warehouse-supervisor">Warehouse Supervisor</a></th><td class="number">1</td></tr>
+<tr><th scope="row"><a class="row-link" href="#transport-supervisor">Transport Supervisor</a></th><td class="number">1</td></tr>
+<tr><th scope="row"><a class="row-link" href="#hr-officer">HR Officer</a></th><td class="number">3</td></tr>
+<tr><th scope="row"><a class="row-link" href="#payroll-officer">Payroll Officer</a></th><td class="number">2</td></tr>
+<tr><th scope="row"><a class="row-link" href="#payroll-clerk">Payroll Clerk</a></th><td class="number">1</td></tr>
+<tr><th scope="row"><a class="row-link" href="#accountant">Accountant</a></th><td class="number">4</td></tr>
+<tr><th scope="row"><a class="row-link" href="#accounts-clerk">Accounts Clerk</a></th><td class="number">6</td></tr>
+<tr><th scope="row"><a class="row-link" href="#dispatcher">Dispatcher</a></th><td class="number">9</td></tr>
+<tr><th scope="row"><a class="row-link" href="#transport-clerk">Transport Clerk</a></th><td class="number">1</td></tr>
+<tr><th scope="row"><a class="row-link" href="#vehicle-mechanic">Vehicle Mechanic</a></th><td class="number">8</td></tr>
+<tr><th scope="row"><a class="row-link" href="#driver">Driver</a></th><td class="number">46</td></tr>
+<tr><th scope="row"><a class="row-link" href="#security-officer">Security Officer</a></th><td class="number">12</td></tr>
+<tr><th scope="row"><a class="row-link" href="#packing-line-lead">Packing Line Lead</a></th><td class="number">6</td></tr>
+<tr><th scope="row"><a class="row-link" href="#packing-operator">Packing Operator</a></th><td class="number">96</td></tr>
+<tr><th scope="row"><a class="row-link" href="#warehouse-operator">Warehouse Operator</a></th><td class="number">44</td></tr>
+<tr><th scope="row"><a class="row-link" href="#cleaner">Cleaner</a></th><td class="number">5</td></tr>
+</tbody>
+</table>
+</div>
+<p class="soft mt-4">A position is a job title. An <a class="link" href="import-start.html">import</a> uses these titles and does not add new ones.</p>
+    </main>
+    <aside class="panel" aria-label="The selected position">
+<a class="back-link panel-back" href="#"><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><path d="M16 10H4m5-5-5 5 5 5"/></svg> Positions</a>
+<div class="contents" data-panel>
+<h2 tabindex="-1">Operations Director</h2>
+<p class="mt-1"><a class="link" href="employees.html?position=Operations+Director">See 1 active employee</a></p>
+<form class="form mt-4" data-record="operations-director" novalidate>
+<div class="field">
+<label for="rename">Title</label>
+<input class="input" id="rename" type="text" name="name" value="Operations Director" autocomplete="off" required>
+</div>
+<p class="field-error" id="rename-problem" role="alert" hidden><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v4.75m0 2.75v.01"/></svg> <span></span></p>
+<div class="actions"><button class="button button-primary" type="submit">Save title</button></div>
+<p class="notice" role="status" hidden></p>
+</form>
+</div>
+<section class="panel-section mt-4" id="add">
+<h3>Add a position</h3>
+<form class="form" data-add novalidate>
+<div class="field">
+<label for="new-name">Title</label>
+<input class="input" id="new-name" type="text" name="name" value="" autocomplete="off" required>
+</div>
+<p class="field-error" id="new-name-problem" role="alert" hidden><svg class="icon" viewBox="0 0 20 20" aria-hidden="true"><circle cx="10" cy="10" r="7.5"/><path d="M10 6v4.75m0 2.75v.01"/></svg> <span></span></p>
+<div class="actions"><button class="button" type="submit">Add position</button></div>
+<p class="notice" role="status" hidden></p>
+</form>
+</section>
+    </aside>
+    <script type="application/json" id="page-data">
+{"kind": "position", "filter": "position", "records": [{"id": "operations-director", "name": "Operations Director", "count": 1}, {"id": "hr-and-general-affairs-manager", "name": "HR and General Affairs Manager", "count": 1}, {"id": "finance-manager", "name": "Finance Manager", "count": 1}, {"id": "warehouse-supervisor", "name": "Warehouse Supervisor", "count": 1}, {"id": "transport-supervisor", "name": "Transport Supervisor", "count": 1}, {"id": "hr-officer", "name": "HR Officer", "count": 3}, {"id": "payroll-officer", "name": "Payroll Officer", "count": 2}, {"id": "payroll-clerk", "name": "Payroll Clerk", "count": 1}, {"id": "accountant", "name": "Accountant", "count": 4}, {"id": "accounts-clerk", "name": "Accounts Clerk", "count": 6}, {"id": "dispatcher", "name": "Dispatcher", "count": 9}, {"id": "transport-clerk", "name": "Transport Clerk", "count": 1}, {"id": "vehicle-mechanic", "name": "Vehicle Mechanic", "count": 8}, {"id": "driver", "name": "Driver", "count": 46}, {"id": "security-officer", "name": "Security Officer", "count": 12}, {"id": "packing-line-lead", "name": "Packing Line Lead", "count": 6}, {"id": "packing-operator", "name": "Packing Operator", "count": 96}, {"id": "warehouse-operator", "name": "Warehouse Operator", "count": 44}, {"id": "cleaner", "name": "Cleaner", "count": 5}]}
+    </script>
+  </body>
+</html>

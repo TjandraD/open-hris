@@ -1,0 +1,7 @@
+#!/usr/bin/env sh
+# Compiles design/design.css to design/assets/design.css for the static screens.
+# Run it after a change to design/design.css, design/*.html or
+# app/assets/tailwind/theme.css. Then open design/index.html in a browser.
+set -e
+cd "$(dirname "$0")/.."
+exec bundle exec tailwindcss -i design/design.css -o design/assets/design.css --minify "$@"

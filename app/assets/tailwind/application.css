@@ -1,1 +1,5 @@
 @import "tailwindcss";
+@import "./theme.css";
+
+/* The static design pages compile to their own stylesheet. See bin/design-build. */
+@source not "../../../design";
