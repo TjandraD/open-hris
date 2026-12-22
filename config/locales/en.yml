@@ -1,0 +1,9 @@
+# All interface text lives in locale files. See https://guides.rubyonrails.org/i18n.html
+en:
+  app:
+    name: open-hris
+  home:
+    show:
+      description: An open-source HR information system that many companies can share.
+      repository: GitHub repository
+      wiki: Wiki

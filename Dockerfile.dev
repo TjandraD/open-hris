@@ -1,0 +1,25 @@
+# syntax=docker/dockerfile:1
+# Development image used by compose.yaml. The production image is in Dockerfile.
+
+ARG RUBY_VERSION=4.0.10
+FROM docker.io/library/ruby:$RUBY_VERSION-slim
+
+WORKDIR /rails
+
+# The PostgreSQL client tools must be at least as new as the server (version 18).
+RUN apt-get update -qq && \
+    apt-get install --no-install-recommends -y build-essential git libpq-dev libyaml-dev pkg-config postgresql-common && \
+    /usr/share/postgresql-common/pgdg/apt.postgresql.org.sh -y && \
+    apt-get install --no-install-recommends -y postgresql-client-18 && \
+    rm -rf /var/lib/apt/lists /var/cache/apt/archives
+
+ENV BUNDLE_PATH="/usr/local/bundle"
+
+COPY .ruby-version Gemfile Gemfile.lock ./
+RUN bundle install
+
+COPY . .
+RUN bin/rails tailwindcss:build
+
+EXPOSE 3000
+CMD ["bash", "-c", "bin/rails db:prepare && exec bin/rails server -b 0.0.0.0"]

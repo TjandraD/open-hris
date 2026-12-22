@@ -1,0 +1,10 @@
+<section class="mx-auto max-w-xl px-6 py-24 text-center">
+  <h1 class="text-4xl font-semibold tracking-tight text-slate-900"><%= t("app.name") %></h1>
+  <p class="mt-4 text-lg text-slate-600"><%= t(".description") %></p>
+  <nav class="mt-8 flex justify-center gap-4">
+    <%= link_to t(".repository"), "https://github.com/TjandraD/open-hris",
+          class: "rounded-md bg-slate-900 px-4 py-2 text-sm font-medium text-white hover:bg-slate-700" %>
+    <%= link_to t(".wiki"), "https://github.com/TjandraD/open-hris/wiki",
+          class: "rounded-md border border-slate-300 px-4 py-2 text-sm font-medium text-slate-700 hover:bg-slate-100" %>
+  </nav>
+</section>
